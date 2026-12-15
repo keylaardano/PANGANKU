@@ -1,0 +1,183 @@
+/* =====================================================
+   PANGANKU - LOGIN PAGE (public/css/login.css)
+   ===================================================== */
+
+:root {
+  --login-bg: #FAFBF8;
+  --login-card: #FFFFFF;
+  --login-text: #243D2E;
+  --login-muted: #5C7265;
+  --login-primary: #25845A;
+  --login-primary-hover: #1D6B48;
+  --login-border: #D9E2DC;
+  --login-focus: rgba(37, 132, 90, 0.16);
+  --login-error-bg: #FEF2F2;
+  --login-error-border: #FCA5A5;
+  --login-error-text: #B91C1C;
+  --login-success-bg: #ECFDF5;
+  --login-success-border: #6EE7B7;
+  --login-success-text: #065F46;
+}
+
+.login-page {
+  min-height: 100vh;
+  background-color: var(--login-bg);
+  color: var(--login-text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  box-sizing: border-box;
+}
+
+.login-page *,
+.login-page *::before,
+.login-page *::after {
+  box-sizing: border-box;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background-color: var(--login-card);
+  border: 1px solid var(--login-border);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 12px 32px rgba(36, 61, 46, 0.06);
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.login-title {
+  margin: 0 0 0.35rem;
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--login-text);
+}
+
+.login-subtitle {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--login-muted);
+}
+
+/* Alert sukses (redirect dari RegisterController) */
+.login-alert-success {
+  background-color: var(--login-success-bg);
+  border: 1px solid var(--login-success-border);
+  color: var(--login-success-text);
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Alert error login */
+.login-alert-error {
+  background-color: var(--login-error-bg);
+  border: 1px solid var(--login-error-border);
+  color: var(--login-error-text);
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  margin-bottom: 1.25rem;
+}
+
+.login-form-group {
+  margin-bottom: 1.1rem;
+}
+
+.login-label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  color: var(--login-text);
+}
+
+.login-input {
+  width: 100%;
+  padding: 0.72rem 0.9rem;
+  font-size: 0.95rem;
+  color: var(--login-text);
+  background-color: #FFFFFF;
+  border: 1.5px solid var(--login-border);
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-input:focus {
+  border-color: var(--login-primary);
+  box-shadow: 0 0 0 4px var(--login-focus);
+}
+
+.login-input.is-invalid {
+  border-color: var(--login-error-text);
+  background-color: #FFFBFB;
+}
+
+.login-input.is-invalid:focus {
+  box-shadow: 0 0 0 4px rgba(185, 28, 28, 0.14);
+}
+
+.login-error-text {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--login-error-text);
+}
+
+.login-btn {
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.8rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  background-color: var(--login-primary);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.login-btn:hover {
+  background-color: var(--login-primary-hover);
+}
+
+.login-btn:active {
+  transform: scale(0.99);
+}
+
+.login-footer {
+  margin-top: 1.35rem;
+  text-align: center;
+  font-size: 0.88rem;
+  color: var(--login-muted);
+}
+
+.login-footer a {
+  color: var(--login-primary);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.login-footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 1.5rem 1.25rem;
+    border-radius: 12px;
+  }
+
+  .login-title {
+    font-size: 1.38rem;
+  }
+}

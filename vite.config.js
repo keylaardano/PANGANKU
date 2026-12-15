@@ -6,7 +6,25 @@ import tailwindcss from '@tailwindcss/vite';
 export default defineConfig({
     plugins: [
         laravel({
-            input: ['resources/css/app.css', 'resources/js/app.js'],
+            input: [
+                'resources/js/app.js',
+                'resources/js/checkout.js',
+                'resources/js/home.js',
+                'resources/js/jelajah.js',
+                'resources/js/keranjang.js',
+                'resources/js/landing.js',
+                'resources/js/merchant/auth.js',
+                'resources/js/merchant/keuangan.js',
+                'resources/js/merchant/order-detail.js',
+                'resources/js/merchant/merchant.js',
+                'resources/js/merchant/produk-detail.js',
+                'resources/js/merchant/produk.js',
+                'resources/js/merchant/profil.js',
+                'resources/js/merchant/scan.js',
+                'resources/js/order-success.js',
+                'resources/js/product-detail.js',
+                'resources/css/app.css',
+            ],
             refresh: true,
             fonts: [
                 bunny('Instrument Sans', {

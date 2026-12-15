@@ -1,0 +1,11 @@
+#pkReview .pk-rescan-equal-actions.pk-new-actions {grid-template-columns:repeat(2,minmax(0,1fr));}
+#pkReview .pk-rescan-equal-actions {display:grid !important;grid-template-columns:auto auto minmax(0,1fr);gap:.65rem;align-items:stretch;}
+#pkReview .pk-rescan-equal-actions > a,
+#pkReview .pk-rescan-equal-actions > button:not([hidden]) {display:flex !important;align-items:center;justify-content:center;gap:.4rem;width:auto !important;min-width:0;max-width:none;min-height:3rem;height:auto;box-sizing:border-box;margin:0 !important;padding:.75rem 1rem;border-radius:.5rem;font-family:inherit;font-size:.875rem;font-weight:700;line-height:1.35;text-align:center;white-space:normal;text-decoration:none;}
+#pkReview .pk-rescan-equal-actions > [hidden] {display:none !important;}
+#pkReview .pk-rescan-equal-actions > a {background:#fff;color:#35483A;border:1px solid #DDE4DC;}
+#pkReview .pk-rescan-equal-actions > a:hover {background:#F5F8F4;border-color:#A9C4AE;}
+#pkReview .pk-rescan-equal-actions > button[type=submit] {background:linear-gradient(to bottom right,#2EC4CD,#A3DDA8);color:#fff;border:1px solid transparent;}
+#pkReview .pk-rescan-equal-actions > button[type=submit]:hover:not(:disabled) {background:linear-gradient(to bottom right,#25B4BD,#8CCF96);}
+#pkReview .pk-rescan-equal-actions > :focus-visible {outline:2px solid #246443;outline-offset:2px;}
+@media(max-width:36rem){#pkReview .pk-rescan-equal-actions,#pkReview .pk-rescan-equal-actions.pk-new-actions {grid-template-columns:minmax(0,1fr);}}

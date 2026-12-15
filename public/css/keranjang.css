@@ -1,0 +1,578 @@
+
+.keranjang-page {
+    min-height: 75vh;
+    padding: 45px 6%;
+    background: #F7FBF8;
+}
+
+.keranjang-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.keranjang-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.keranjang-subtitle {
+    color: #2EC4CD;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.keranjang-header h1 {
+    color: #263D36;
+    font-size: 32px;
+    margin: 7px 0;
+    font-weight: 800;
+}
+
+.keranjang-header p {
+    color: #84938C;
+    margin: 0;
+    font-size: 14px;
+}
+
+.lanjut-belanja {
+    color: #219FA7;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.lanjut-belanja:hover {
+    color: #16858C;
+}
+
+.keranjang-alert {
+    padding: 13px 17px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.keranjang-alert.success {
+    background: #EAF8EF;
+    color: #27844D;
+    border: 1px solid #CDEBD6;
+}
+
+.keranjang-alert.error {
+    background: #FFF0ED;
+    color: #C64F40;
+    border: 1px solid #F5D3CC;
+}
+
+.keranjang-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 25px;
+    align-items: start;
+}
+
+.keranjang-list {
+    min-width: 0;
+    background: #FFFFFF;
+    border-radius: 18px;
+    padding: 22px;
+    box-shadow: 0 5px 22px rgba(40, 90, 65, 0.06);
+}
+
+.keranjang-list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #EDF2EE;
+    color: #89958E;
+    font-size: 13px;
+}
+
+.pilih-semua {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #344A40;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.keranjang-item {
+    display: grid;
+    grid-template-columns: 22px 95px minmax(0, 1fr) 115px 125px;
+    gap: 15px;
+    align-items: center;
+    padding: 22px 0;
+    border-bottom: 1px solid #EDF2EE;
+}
+
+.keranjang-item:last-child {
+    border-bottom: none;
+}
+
+.item-checkbox input,
+.pilih-semua input {
+    width: 17px;
+    height: 17px;
+    accent-color: #2EC4CD;
+    cursor: pointer;
+}
+
+.item-foto {
+    width: 95px;
+    height: 95px;
+    border-radius: 13px;
+    overflow: hidden;
+    background: #EFF8F1;
+    flex-shrink: 0;
+}
+
+.item-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.foto-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+}
+
+.item-detail {
+    min-width: 0;
+}
+
+.item-detail h3 {
+    color: #30473B;
+    font-size: 15px;
+    font-weight: 800;
+    margin: 0 0 6px;
+}
+
+.item-detail p {
+    color: #929D96;
+    font-size: 12px;
+    margin: 0 0 9px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.item-harga {
+    display: block;
+    color: #219FA7;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.item-detail > small {
+    display: block;
+    color: #9AA59E;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.hapus-produk {
+    margin-top: 9px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #E17A69;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.hapus-produk:hover {
+    color: #C64F40;
+}
+
+.item-quantity > span,
+.item-subtotal > span {
+    display: block;
+    color: #9AA59E;
+    font-size: 11px;
+    margin-bottom: 9px;
+}
+
+.quantity-update-form {
+    margin: 0;
+}
+
+.quantity-control {
+    display: flex;
+    align-items: center;
+    border: 1px solid #DCEBE1;
+    border-radius: 8px;
+    overflow: hidden;
+    width: fit-content;
+    background: #FFFFFF;
+}
+
+.quantity-control button {
+    width: 29px;
+    height: 32px;
+    flex-shrink: 0;
+    border: none;
+    background: #EFF8F1;
+    color: #219FA7;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.quantity-control button:hover:not(:disabled) {
+    background: #DDF3E4;
+}
+
+.quantity-control button:disabled {
+    color: #B9C8BE;
+    background: #F5F7F5;
+    cursor: not-allowed;
+}
+
+.quantity-control input {
+    width: 48px;
+    height: 32px;
+    padding: 0 2px;
+    border: none;
+    outline: none;
+    text-align: center;
+    color: #344A40;
+    font-size: 12px;
+    font-weight: 700;
+    background: #FFFFFF;
+    appearance: textfield;
+    -moz-appearance: textfield;
+}
+
+.quantity-control input::-webkit-inner-spin-button,
+.quantity-control input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.item-quantity > small {
+    display: block;
+    color: #9AA59E;
+    font-size: 10px;
+    margin-top: 6px;
+}
+
+.item-subtotal strong {
+    display: block;
+    color: #344A40;
+    font-size: 13px;
+    white-space: nowrap;
+    font-weight: 800;
+}
+
+.ringkasan-keranjang {
+    position: sticky;
+    top: 100px;
+    background: #FFFFFF;
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 5px 22px rgba(40, 90, 65, 0.06);
+}
+
+.ringkasan-keranjang h2 {
+    color: #30473B;
+    font-size: 18px;
+    font-weight: 800;
+    margin: 0 0 23px;
+}
+
+.ringkasan-detail {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 16px;
+    color: #87948C;
+    font-size: 13px;
+}
+
+.ringkasan-detail strong {
+    color: #344A40;
+    font-weight: 800;
+}
+
+.ringkasan-divider {
+    border-top: 1px dashed #DCE9DF;
+    margin: 20px 0;
+}
+
+.ringkasan-total {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 22px;
+    color: #344A40;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.ringkasan-total strong {
+    color: #219FA7;
+    font-size: 23px;
+}
+
+.checkout-button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    color: #FFFFFF;
+    background: linear-gradient(to bottom right, #2EC4CD, #A3DDA8);
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.checkout-button:hover:not(:disabled) {
+    background: linear-gradient(to bottom right, #25B4BD, #8CCF96);
+    transform: translateY(-2px);
+}
+
+.checkout-button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.ringkasan-note {
+    color: #A0AAA3;
+    font-size: 11px;
+    line-height: 1.6;
+    text-align: center;
+    margin: 13px 0 0;
+}
+
+.keranjang-kosong {
+    background: #FFFFFF;
+    border-radius: 20px;
+    min-height: 400px;
+    padding: 55px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 5px 22px rgba(40, 90, 65, 0.06);
+}
+
+.kosong-icon {
+    width: 105px;
+    height: 105px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #EAF8EF;
+    border-radius: 50%;
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.keranjang-kosong h2 {
+    color: #30473B;
+    font-size: 23px;
+    margin: 0 0 10px;
+}
+
+.keranjang-kosong p {
+    max-width: 430px;
+    color: #929D96;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0 0 25px;
+}
+
+.mulai-belanja {
+    display: inline-block;
+    padding: 13px 28px;
+    border-radius: 10px;
+    color: #FFFFFF;
+    background: linear-gradient(to bottom right, #2EC4CD, #A3DDA8);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 800;
+    transition: 0.2s;
+}
+
+.mulai-belanja:hover {
+    color: #FFFFFF;
+    background: linear-gradient(to bottom right, #25B4BD, #8CCF96);
+}
+
+@media (max-width: 1100px) {
+    .keranjang-content {
+        grid-template-columns: minmax(0, 1fr) 290px;
+        gap: 18px;
+    }
+
+    .keranjang-item {
+        grid-template-columns: 20px 80px minmax(0, 1fr) 105px;
+        gap: 12px;
+    }
+
+    .item-foto {
+        width: 80px;
+        height: 80px;
+    }
+
+    .item-subtotal {
+        grid-column: 3 / 5;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .item-subtotal > span {
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: 950px) {
+    .keranjang-content {
+        grid-template-columns: 1fr;
+    }
+
+    .ringkasan-keranjang {
+        position: static;
+    }
+
+    .keranjang-item {
+        grid-template-columns: 22px 85px minmax(0, 1fr) 115px 125px;
+    }
+
+    .item-foto {
+        width: 85px;
+        height: 85px;
+    }
+
+    .item-subtotal {
+        grid-column: auto;
+        display: block;
+    }
+
+    .item-subtotal > span {
+        margin-bottom: 9px;
+    }
+}
+
+@media (max-width: 650px) {
+    .keranjang-page {
+        padding: 30px 4%;
+    }
+
+    .keranjang-header {
+        align-items: flex-start;
+        flex-direction: column;
+        margin-bottom: 25px;
+    }
+
+    .keranjang-header h1 {
+        font-size: 25px;
+    }
+
+    .keranjang-header p {
+        font-size: 12px;
+    }
+
+    .keranjang-list {
+        padding: 15px;
+    }
+
+    .keranjang-item {
+        grid-template-columns: 20px 75px minmax(0, 1fr);
+        gap: 10px;
+        padding: 18px 0;
+    }
+
+    .item-foto {
+        width: 75px;
+        height: 75px;
+    }
+
+    .item-detail h3 {
+        font-size: 13px;
+    }
+
+    .item-detail p {
+        font-size: 11px;
+    }
+
+    .item-harga {
+        font-size: 13px;
+    }
+
+    .item-quantity {
+        grid-column: 2;
+    }
+
+    .item-subtotal {
+        grid-column: 3;
+        align-self: center;
+    }
+
+    .item-subtotal strong {
+        font-size: 12px;
+    }
+
+    .ringkasan-keranjang {
+        padding: 20px;
+    }
+
+    .keranjang-kosong {
+        min-height: 350px;
+        padding: 40px 18px;
+    }
+
+    .keranjang-kosong h2 {
+        font-size: 20px;
+    }
+
+    .keranjang-kosong p {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 380px) {
+    .keranjang-item {
+        grid-template-columns: 18px 65px minmax(0, 1fr);
+        gap: 8px;
+    }
+
+    .item-foto {
+        width: 65px;
+        height: 65px;
+    }
+
+    .quantity-control button {
+        width: 25px;
+    }
+
+    .quantity-control input {
+        width: 40px;
+    }
+
+    .item-subtotal strong {
+        font-size: 11px;
+    }
+}

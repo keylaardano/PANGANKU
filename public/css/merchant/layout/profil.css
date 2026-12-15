@@ -1,0 +1,2474 @@
+:root {
+    --leaf-900: #123a28;
+    --leaf-800: #17482f;
+    --teal-500: #2ec5ce;
+    --teal-600: #159da4;
+    --ink: #1b3227;
+    --paper: #f5f7f6;
+    --line: #dfe8e4;
+    --font-body: Inter, sans-serif;
+}
+* {
+    box-sizing: border-box;
+}
+[hidden] {
+    display: none!important;
+}
+body.profile-redesign {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 15px/1.55 Inter,sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+body.profile-redesign .seller-content {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    padding-top: clamp(90px,8vw,116px);
+}
+body.profile-redesign #appView {
+    width: 94%;
+    max-width: none;
+    margin: 0 auto;
+    padding: 0 0 40px;
+    min-width: 0;
+}
+.profile-redesign .page-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+.page-head h1 {
+    font-size: clamp(26px,2.2vw,40px);
+    font-weight: 800;
+    letter-spacing: -.045em;
+    margin: 6px 0;
+}
+.page-head p,.card-sub {
+    color: #61736b;
+    margin: 0;
+}
+.page-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    color: #087f83;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+}
+.page-head-actions {
+    flex-shrink: 0;
+}
+.profile-workspace {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) minmax(0,2fr);
+    gap: 24px;
+    align-items: start;
+}
+.profile-overview,.profile-grid,.profile-side {
+    display: grid;
+    gap: 20px;
+    min-width: 0;
+    align-items: start;
+}
+.profile-grid {
+    grid-template-columns: minmax(0,1fr);
+}
+.profile-side {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+}
+.card,.store-hero {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: 0 4px 16px #123a2807;
+    min-width: 0;
+}
+.card {
+    padding: clamp(18px,1.6vw,30px);
+}
+.card-head {
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--line);
+}
+.card-title {
+    font-size: 19px;
+    font-weight: 750;
+    margin: 0 0 5px;
+}
+.card-sub {
+    font-size: 13px;
+}
+.store-hero {
+    overflow: hidden;
+}
+.store-banner {
+    height: clamp(130px,12vw,220px);
+    position: relative;
+    background: linear-gradient(120deg,#087f83,#2ec5ce 70%,#fcd34d);
+}
+.store-banner>img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.cover-actions {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    left: 12px;
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.store-hero-body {
+    padding: 0 22px 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+.store-avatar-wrap {
+    position: relative;
+    margin-top: -36px;
+}
+.store-avatar {
+    display: grid;
+    place-items: center;
+    width: 80px;
+    height: 80px;
+    border: 4px solid white;
+    border-radius: 20px;
+    background: #e0f4ef;
+    color: #087f83;
+    font-size: 32px;
+    overflow: hidden;
+}
+.avatar-upload {
+    position: absolute;
+    bottom: 0;
+    right: -6px;
+    background: #087f83;
+    color: white;
+    border: 2px solid white;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+}
+.store-identity {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+.store-identity h2 {
+    font-size: 24px;
+    font-weight: 800;
+    margin: 0 0 6px;
+}
+.store-identity p {
+    margin: 3px 0;
+    color: #61736b;
+    font-size: 13px;
+}
+.store-stats {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    width: 100%;
+    border-top: 1px solid var(--line);
+    padding-top: 16px;
+    text-align: center;
+}
+.store-stats b,.store-stats span {
+    display: block;
+}
+.store-stats b {
+    font-size: 22px;
+}
+.store-stats span {
+    font-size: 12px;
+    color: #61736b;
+}
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 18px 22px;
+}
+.field {
+    display: grid;
+    gap: 7px;
+    min-width: 0;
+    font-weight: 600;
+    font-size: 14px;
+}
+.field-full {
+    grid-column: 1/-1;
+}
+.field input,.field textarea {
+    width: 100%;
+    min-width: 0;
+    border: 1px solid #d6e1dc;
+    border-radius: 9px;
+    padding: 11px 13px;
+    background: #fbfcfc;
+    font: inherit;
+    font-weight: 400;
+    color: inherit;
+    min-height: 46px;
+}
+.field textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+.form-foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    border-top: 1px solid var(--line);
+    padding-top: 20px;
+    margin-top: 22px;
+}
+.form-note,.mini-note {
+    font-size: 12px;
+    color: #61736b;
+}
+.switch-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+.switch-row>span:first-child {
+    flex: 1;
+}
+.switch-row small {
+    display: block;
+    color: #61736b;
+    font-size: 12px;
+}
+.switch-row input {
+    appearance: none;
+    width: 46px;
+    height: 26px;
+    border-radius: 30px;
+    background: #a8b6af;
+    flex: none;
+    position: relative;
+    cursor: pointer;
+}
+.switch-row input:before {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 20px;
+    height: 20px;
+    background: white;
+    border-radius: 50%;
+    transition: transform .2s;
+}
+.switch-row input:checked {
+    background: #16835d;
+}
+.switch-row input:checked:before {
+    transform: translateX(20px);
+}
+.switch-track {
+    display: none;
+}
+.mini-note {
+    margin-top: 14px;
+}
+.location-card {
+    display: grid;
+    gap: 5px;
+    background: #f0f8f5;
+    padding: 16px;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+.location-pin {
+    color: #087f83;
+    font-size: 22px;
+}
+.account-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    text-align: left;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    background: white;
+    padding: 13px 0;
+    color: inherit;
+}
+.account-row>i:first-child {
+    background: #e5f6f4;
+    color: #087f83;
+    padding: 10px;
+    border-radius: 9px;
+    font-size: 18px;
+}
+.account-row div {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+.account-row strong,.account-row small {
+    display: block;
+}
+.account-row small {
+    font-size: 12px;
+    color: #61736b;
+}
+.account-action:hover {
+    background: #f5faf9;
+}
+.danger-card {
+    border-color: #efcaca;
+}
+.danger-card .card-title {
+    color: #b42323;
+}
+.danger-card .profile-modal label {
+    display: block;
+    margin: 12px 0;
+}
+.profile-modal input {
+    min-height: 44px;
+    margin-top: 6px;
+}
+.modal-content {
+    border-radius: 16px;
+}
+:focus-visible {
+    outline: 2px solid #087f83;
+    outline-offset: 3px;
+}
+body.profile-redesign {
+    --leaf-700: #1B5C3B;
+    --leaf-600: #1F794C;
+    --leaf-400: #2FAE6E;
+    --mint-50: #F5FAF4;
+    --mint-100: #EFF8F0;
+    --mint-300: #CDE7D2;
+    --surface: #FFFFFF;
+    --ink-soft: #42584B;
+    --ui-border: #E4EBE4;
+    --ui-radius-sm: 10px;
+}
+.profile-redesign .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    padding: .65rem 1.1rem;
+    border: 1px solid transparent;
+    border-radius: .55rem;
+    font-family: var(--font-body);
+    font-size: .82rem;
+    font-weight: 700;
+    letter-spacing: .005em;
+    text-decoration: none;
+    white-space: normal;
+    line-height: 1.35;
+    min-height: 42px;
+    transition: background-color .18s ease,background .18s ease,border-color .18s ease,color .18s ease,box-shadow .18s ease;
+    transform: none!important;
+}
+.profile-redesign .btn i {
+    font-size: .92rem;
+}
+.profile-redesign .btn-primary,.profile-redesign .btn-primary:focus,.profile-redesign .btn-primary:disabled {
+    background: linear-gradient(to bottom right,#29BCC6,#5FBE84);
+    border: none;
+    border-radius: .5rem;
+    color: #fff;
+    box-shadow: 0 10px 20px -16px rgba(24,90,57,.9);
+}
+.profile-redesign .btn-primary:hover {
+    background: linear-gradient(to bottom right,#22ADB6,#52B278);
+    color: white;
+}
+.profile-redesign .btn-primary:active {
+    background: linear-gradient(to bottom right,#1C9AA2,#48A66D);
+    color: white;
+}
+.profile-redesign .btn-ghost {
+    background: #fff;
+    border-color: var(--ui-border);
+    color: #2C4335;
+}
+.profile-redesign .btn-ghost:hover {
+    background: var(--mint-50);
+    border-color: var(--mint-300);
+    color: var(--leaf-700);
+}
+.profile-redesign .cover-actions .btn {
+    background: #fff!important;
+    color: #123A28!important;
+    border: 1px solid white!important;
+    min-height: 44px;
+}
+.profile-redesign .btn:disabled {
+    cursor: not-allowed;
+    opacity: .55;
+}
+body.profile-redesign #appView {
+    width: calc(100% - 48px);
+    max-width: 1320px;
+    margin: auto;
+    padding: 0 0 40px;
+    font-size: 15px;
+}
+body.profile-redesign .seller-content {
+    padding-top: clamp(90px,7vw,110px);
+}
+.profile-redesign .page-head {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: linear-gradient(110deg,#fff 8%,#e0f5f1 58%,#fff0b1);
+    border: 1px solid #e1debc;
+    border-top: 3px solid #fcd34d;
+    border-radius: 16px;
+    padding: 24px 30px;
+    min-height: 140px;
+    box-shadow: 0 5px 18px #17482f0a;
+}
+.profile-redesign .page-head:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: linear-gradient(135deg,transparent 72%,#2ec5ce12 72% 79%,transparent 79% 85%,#fcd34d25 85% 94%,transparent 94%);
+}
+.profile-redesign .page-eyebrow {
+    display: inline-flex;
+    gap: 6px;
+    align-items: center;
+    background: #fcd34d;
+    color: #514010;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 11px;
+}
+.profile-redesign .page-head h1 {
+    font-size: clamp(26px,2.2vw,32px);
+}
+.profile-redesign .store-hero {
+    margin-bottom: 24px;
+}
+.profile-redesign .store-banner {
+    height: clamp(150px,16vw,230px);
+    background: linear-gradient(125deg,#087f83,#2ec5ce 60%,#58b98d);
+}
+.profile-redesign .store-banner:before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(135deg,transparent 65%,#ffffff12 65% 72%,transparent 72% 80%,#fcd34d25 80% 88%,transparent 88%);
+}
+.profile-redesign .store-banner>img {
+    position: relative;
+}
+.profile-redesign .cover-actions {
+    z-index: 2;
+}
+.profile-redesign .store-hero-body {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 18px 24px 24px;
+}
+.profile-redesign .store-avatar-wrap {
+    margin-top: -55px;
+    flex: none;
+}
+.profile-redesign .store-avatar {
+    width: 96px;
+    height: 96px;
+}
+.profile-redesign .store-identity {
+    flex: 1 1 180px;
+}
+.profile-redesign .store-state {
+    display: inline-flex;
+    gap: 6px;
+    align-items: center;
+    font-size: 12px;
+    color: #687970;
+}
+.profile-redesign .store-state.is-active {
+    color: #16835d;
+}
+.profile-redesign .store-state i {
+    font-size: 8px;
+}
+.profile-redesign .store-stats {
+    width: auto;
+    flex: 1 1 330px;
+    max-width: 460px;
+    border: 0;
+    padding: 0;
+    gap: 10px;
+}
+.profile-redesign .store-stats>div {
+    padding: 12px 6px;
+    background: #e5f6f4;
+    border-radius: 10px;
+}
+.profile-redesign .store-stats>div:nth-child(2) {
+    background: #fff3c8;
+}
+.profile-redesign .store-stats>div:nth-child(3) {
+    background: #e7f2e8;
+}
+.profile-redesign .store-stats i {
+    color: #187d65;
+    font-size: 18px;
+}
+.profile-redesign .profile-workspace {
+    grid-template-columns: minmax(0,3fr) minmax(0,2fr);
+    gap: 24px;
+    align-items: stretch;
+}
+.profile-redesign .profile-side {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.profile-redesign .card {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+}
+.profile-redesign .card-title {
+    font-size: 19px;
+    color: #123a28;
+}
+.profile-redesign .card-title i {
+    color: #087f83;
+    margin-right: 6px;
+}
+.profile-redesign .information-panel {
+    border-top: 3px solid #2ec5ce;
+}
+.profile-redesign .form-grid {
+    gap: 16px 20px;
+}
+.profile-redesign .form-section {
+    grid-column: 1/-1;
+    color: #087f83;
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0;
+}
+.profile-redesign .section-divider {
+    border-top: 1px solid var(--line);
+    padding-top: 18px;
+    margin-top: 4px;
+}
+.profile-redesign .form-foot {
+    margin-top: auto;
+    padding-top: 20px;
+}
+.profile-redesign .form-grid {
+    margin-bottom: 22px;
+}
+.profile-redesign .status-panel {
+    border-top: 3px solid #68be91;
+}
+.profile-redesign .switch-row {
+    background: #eaf7ef;
+    padding: 14px;
+    border-radius: 10px;
+}
+.profile-redesign .location-panel {
+    border-top: 3px solid #fcd34d;
+}
+.profile-redesign .location-card {
+    background: #fff8df;
+    padding: 16px;
+}
+.profile-redesign .account-settings {
+    border-top: 3px solid #2ec5ce;
+    flex: 1;
+}
+.profile-redesign .account-row {
+    min-height: 60px;
+}
+.profile-redesign .account-row:last-child {
+    border-bottom: 0;
+}
+.profile-redesign .danger-row {
+    color: #b42323;
+}
+.profile-redesign .danger-row>i:first-child {
+    background: #fff0ed;
+    color: #b42323;
+}
+.profile-redesign .danger-row:hover {
+    background: #fff5f4;
+}
+@media(max-width:991px) {
+    .profile-redesign .profile-workspace {
+        grid-template-columns: 1fr;
+    }
+    .profile-redesign .profile-side {
+        display: grid;
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+    .profile-redesign .account-settings {
+        grid-column: 1/-1;
+    }
+    .profile-redesign .store-stats {
+        max-width: none;
+    }
+}
+@media(max-width:600px) {
+    body.profile-redesign #appView {
+        width: calc(100% - 24px);
+    }
+    .profile-redesign .page-head {
+        padding: 18px;
+        min-height: 0;
+    }
+    .profile-redesign .page-head-actions,.profile-redesign .page-head-actions .btn,.profile-redesign .form-foot .btn {
+        width: 100%;
+    }
+    .profile-redesign .profile-side,.profile-redesign .form-grid {
+        grid-template-columns: 1fr;
+    }
+    .profile-redesign .card {
+        padding: 16px;
+    }
+    .profile-redesign .store-hero-body {
+        padding: 14px 16px 18px;
+        gap: 12px;
+    }
+    .profile-redesign .store-avatar {
+        width: 76px;
+        height: 76px;
+    }
+    .profile-redesign .store-stats {
+        flex-basis: 100%;
+    }
+    .profile-redesign .field input,.profile-redesign .field textarea {
+        font-size: 16px;
+    }
+    .profile-redesign .cover-actions .btn {
+        font-size: .75rem;
+        padding: 8px;
+    }
+    .profile-redesign .modal-dialog {
+        margin: 12px;
+    }
+    .profile-redesign .form-foot {
+        align-items: stretch;
+    }
+}
+body.profile-redesign #appView {
+    width: 94%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 0 40px;
+}
+body.profile-redesign .seller-content {
+    padding-top: 0;
+    min-width: 0;
+}
+.profile-redesign .profile-workspace {
+    align-items: start;
+    grid-template-columns: minmax(0,3fr) minmax(0,2fr);
+    gap: 24px;
+}
+.profile-redesign .profile-side {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    align-items: stretch;
+    align-content: start;
+    gap: 20px;
+    width: 100%;
+    min-width: 0;
+}
+.profile-redesign .profile-side>.card {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    align-self: stretch;
+    justify-self: stretch;
+    flex: none;
+}
+.profile-redesign .information-panel {
+    align-self: start;
+    width: 100%;
+    min-width: 0;
+}
+.profile-redesign .form-foot {
+    margin-top: 0;
+}
+.profile-redesign .form-grid {
+    margin-bottom: 20px;
+}
+.profile-redesign .store-avatar {
+    width: 112px;
+    height: 112px;
+}
+.profile-redesign .store-avatar-wrap {
+    margin-top: -64px;
+}
+.profile-redesign .store-hero-body {
+    padding: 18px 24px 22px;
+}
+.profile-redesign .account-row {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+.profile-redesign .account-row>i:last-child {
+    flex-shrink: 0;
+}
+.profile-redesign .card-head {
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+}
+.profile-redesign .account-row {
+    padding: 12px 0;
+    min-height: 56px;
+}
+.profile-redesign .location-panel .mini-note {
+    margin-top: 9px;
+}
+.profile-redesign .page-head {
+    margin-bottom: 20px;
+}
+@media(max-width:991px) {
+    .profile-redesign .profile-workspace {
+        grid-template-columns: minmax(0,1fr);
+    }
+    .profile-redesign .profile-side {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+    .profile-redesign .account-settings {
+        grid-column: 1/-1;
+    }
+}
+@media(max-width:600px) {
+    .profile-redesign .profile-side {
+        grid-template-columns: minmax(0,1fr);
+    }
+    .profile-redesign .store-avatar {
+        width: 80px;
+        height: 80px;
+    }
+    .profile-redesign .store-avatar-wrap {
+        margin-top: -42px;
+    }
+    .profile-redesign .store-hero-body {
+        padding: 14px 16px 18px;
+    }
+    .profile-redesign .cover-actions {
+        left: 8px;
+        right: 8px;
+    }
+    .profile-redesign .store-stats {
+        min-width: 0;
+        width: 100%;
+        flex-basis: 100%;
+    }
+    .profile-redesign .card {
+        padding: 16px;
+    }
+}
+body.profile-redesign #appView {
+    padding-bottom: 32px;
+}
+@media(min-width:992px) {
+    .profile-redesign .profile-workspace {
+        align-items: stretch;
+    }
+    .profile-redesign .information-panel {
+        align-self: stretch;
+    }
+    .profile-redesign .information-panel .form-grid {
+        flex: 1 1 auto;
+        grid-template-rows: repeat(7,auto) minmax(min-content,1fr);
+        align-content: stretch;
+    }
+    .profile-redesign .description-field {
+        display: flex;
+        flex-direction: column;
+        grid-row: 8;
+        min-height: 110px;
+    }
+    .profile-redesign .description-field textarea {
+        flex: 1 1 auto;
+        min-height: 100px;
+        height: 100%;
+        resize: vertical;
+    }
+    .profile-redesign .information-panel .form-foot {
+        margin-top: auto;
+        flex-shrink: 0;
+    }
+}
+@media(max-width:991px) {
+    .profile-redesign .information-panel .form-grid {
+        flex: none;
+        grid-template-rows: none;
+    }
+    .profile-redesign .description-field textarea {
+        height: auto;
+        min-height: 100px;
+    }
+}
+body.profile-redesign {
+    --profile-width: min(94%, clamp(1440px, 76vw, 2400px));
+}
+body.profile-redesign #appView,body.profile-redesign .navbar-custom {
+    width: var(--profile-width);
+    max-width: none;
+}
+body.profile-redesign #appView {
+    padding-inline: 0;
+    padding-bottom: 32px;
+}
+.profile-redesign .profile-workspace {
+    gap: clamp(16px,1.6vw,28px);
+}
+.profile-redesign .page-head>div:first-child {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+.profile-redesign .store-hero-body,.profile-redesign .store-stats,.profile-redesign .store-stats>div {
+    min-width: 0;
+}
+.profile-redesign .store-stats span {
+    overflow-wrap: anywhere;
+}
+.profile-redesign .profile-side>.card {
+    min-width: 0;
+}
+.profile-redesign .profile-modal .form-label {
+    display: block;
+    width: 100%;
+}
+.profile-redesign .profile-modal input {
+    width: 100%;
+}
+.profile-redesign .modal-footer {
+    flex-wrap: wrap;
+}
+@media(min-width:992px) {
+    .profile-redesign .profile-workspace {
+        grid-template-columns: minmax(0,3fr) minmax(0,2fr);
+        align-items: stretch;
+    }
+    .profile-redesign .information-panel .form-grid {
+        grid-template-rows: repeat(7,auto) minmax(110px,1fr);
+    }
+}
+@media(min-width:1800px) {
+    .profile-redesign .store-banner {
+        height: clamp(230px,13vw,340px);
+    }
+    .profile-redesign .card {
+        padding: clamp(24px,1.5vw,36px);
+    }
+}
+@media(max-width:991px) {
+    .profile-redesign .profile-workspace {
+        grid-template-columns: minmax(0,1fr);
+    }
+    .profile-redesign .information-panel .form-grid {
+        grid-template-rows: none;
+    }
+    .profile-redesign .description-field {
+        grid-row: auto;
+    }
+    .profile-redesign .profile-side {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+    .profile-redesign .account-settings {
+        grid-column: 1/-1;
+    }
+}
+@media(max-width:600px) {
+    body.profile-redesign {
+        --profile-width: calc(100% - 24px);
+    }
+    .profile-redesign .profile-side,.profile-redesign .form-grid {
+        grid-template-columns: minmax(0,1fr);
+    }
+    .profile-redesign .store-hero-body {
+        display: grid;
+        grid-template-columns: auto minmax(0,1fr);
+        align-items: center;
+    }
+    .profile-redesign .store-stats {
+        grid-column: 1/-1;
+        width: 100%;
+        max-width: none;
+        gap: 6px;
+    }
+    .profile-redesign .store-avatar-wrap {
+        margin-top: -34px;
+    }
+    .profile-redesign .store-identity h2 {
+        font-size: 20px;
+    }
+    .profile-redesign .page-head h1 {
+        font-size: 26px;
+    }
+    .profile-redesign .cover-actions {
+        gap: 6px;
+    }
+    .profile-redesign .form-foot .btn {
+        width: 100%;
+    }
+    .profile-redesign .modal-footer>.btn {
+        flex: 1 1 120px;
+    }
+}
+body.profile-redesign {
+    --profile-width: min(calc(100% - clamp(24px,5vw,80px)), 100%);
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding-top: 0;
+    overflow-x: visible;
+}
+body.profile-redesign #appView,body.profile-redesign .navbar-custom{
+    width: var(--profile-width);
+    max-width: none;
+    min-width: 0;
+    margin-inline: auto;
+}
+body.profile-redesign #appView {
+    margin-block: 0;
+    padding-bottom: 32px;
+}
+body.profile-redesign .navbar-custom {
+    position: sticky;
+    top: 12px;
+    left: auto;
+    right: auto;
+    transform: none;
+    margin-block: 12px 20px;
+    flex-shrink: 0;
+    height: auto;
+}
+body.profile-redesign .navbar-container {
+    min-width: 0;
+    height: auto;
+}
+body.profile-redesign .seller-content {
+    padding-top: 0;
+    max-width: 100%;
+}
+.profile-redesign .profile-workspace,.profile-redesign .profile-side,.profile-redesign .form-grid {
+    min-width: 0;
+    width: 100%;
+}
+.profile-redesign .profile-workspace > *, .profile-redesign .form-grid > *, .profile-redesign .profile-side > *, .profile-redesign .page-head > * {
+    min-width: 0;
+    max-width: 100%;
+}
+.profile-redesign .card,.profile-redesign .store-hero,.profile-redesign .field,.profile-redesign .form-foot,.profile-redesign .account-row {
+    overflow-wrap: anywhere;
+}
+.profile-redesign .field input,.profile-redesign .field textarea,.profile-redesign .profile-modal input {
+    max-width: 100%;
+    min-width: 0;
+}
+.profile-redesign .store-avatar img {
+    max-width: 100%;
+}
+.profile-redesign .cover-actions .btn,.profile-redesign .form-foot .btn,.profile-redesign .page-head-actions .btn {
+    max-width: 100%;
+}
+.profile-redesign .store-stats {
+    min-width: 0;
+}
+.profile-redesign .modal-dialog {
+    max-width: min(500px,calc(100% - 24px));
+    margin-inline: auto;
+}
+.profile-redesign .modal-content,.profile-redesign .modal-body {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+@media(min-width:1600px) {
+    body.profile-redesign {
+        --profile-width: min(88%, calc(100% - 80px));
+    }
+}
+@media(min-width:2400px) {
+    body.profile-redesign {
+        --profile-width: 76%;
+    }
+}
+@media(max-width:1199px) {
+    .profile-redesign .profile-workspace {
+        grid-template-columns: minmax(0,1fr);
+        align-items: start;
+    }
+    .profile-redesign .profile-side {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+    .profile-redesign .account-settings {
+        grid-column: 1/-1;
+    }
+    .profile-redesign .information-panel .form-grid {
+        grid-template-rows: none;
+        flex: none;
+    }
+    .profile-redesign .description-field {
+        grid-row: auto;
+    }
+    .profile-redesign .description-field textarea {
+        height: auto;
+        min-height: 110px;
+    }
+}
+@media(max-width:991.98px) {
+    body.profile-redesign .navbar-container {
+        flex-wrap: wrap;
+    }
+    body.profile-redesign .navbar-collapse {
+        min-width: 0;
+        max-width: 100%;
+    }
+}
+@media(max-width:767px) {
+    body.profile-redesign {
+        --profile-width: calc(100% - 24px);
+    }
+    .profile-redesign .profile-side,.profile-redesign .form-grid {
+        grid-template-columns: minmax(0,1fr);
+    }
+    .profile-redesign .page-head {
+        padding: 18px;
+        min-height: 0;
+        gap: 12px;
+    }
+    .profile-redesign .card {
+        padding: 16px;
+    }
+    .profile-redesign .store-stats {
+        flex-basis: 100%;
+        width: 100%;
+        max-width: none;
+    }
+    .profile-redesign .form-foot .btn {
+        width: 100%;
+    }
+}
+@media(max-width:359px) {
+    .profile-redesign .store-hero-body {
+        grid-template-columns: minmax(0,1fr);
+    }
+    .profile-redesign .store-avatar-wrap {
+        justify-self: start;
+    }
+    .profile-redesign .store-stats {
+        grid-column: 1;
+    }
+    .profile-redesign .navbar-custom .logo-brand {
+        min-width: 0;
+        flex-shrink: 1;
+    }
+    .profile-redesign .navbar-custom .logo-text {
+        font-size: 1rem;
+    }
+    .profile-redesign .navbar-custom .navbar-toggler {
+        flex-shrink: 0;
+    }
+}
+.profile-redesign .photo-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+    align-items: center;
+    min-width: 0;
+}
+.profile-redesign .photo-actions small {
+    flex-basis: 100%;
+    font-size: 12px;
+    color: #61736b;
+}
+.profile-redesign .photo-actions [hidden] {
+    display: none!important;
+}
+.profile-redesign .account-inline {
+    width: 100%;
+    min-width: 0;
+    border-bottom: 1px solid var(--line);
+}
+.profile-redesign .account-inline:last-child {
+    border-bottom: 0;
+}
+.profile-redesign .account-inline summary {
+    cursor: pointer;
+    list-style: none;
+    border-bottom: 0;
+}
+.profile-redesign .account-inline summary::-webkit-details-marker {
+    display: none;
+}
+.profile-redesign .account-inline[open] summary>i:last-child {
+    transform: rotate(180deg);
+}
+.profile-redesign .inline-account-form {
+    display: grid;
+    gap: 12px;
+    padding: 14px;
+    background: #f5faf8;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    margin-bottom: 12px;
+    min-width: 0;
+}
+.profile-redesign .inline-account-form p {
+    margin: 0;
+    font-size: 13px;
+}
+.profile-redesign .inline-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: flex-end;
+}
+.profile-redesign .inline-actions .btn,.profile-redesign .photo-actions .btn {
+    max-width: 100%;
+    white-space: normal;
+}
+@media(max-width:600px) {
+    .profile-redesign .inline-actions .btn {
+        flex: 1 1 100%;
+    }
+    .profile-redesign .inline-account-form input {
+        font-size: 16px;
+    }
+}
+.profile-redesign #appView .btn.btn-primary {
+    background: linear-gradient(to bottom right,#29BCC6,#5FBE84)!important;
+    border: 1px solid transparent!important;
+    border-radius: .5rem!important;
+    color: #fff!important;
+    min-height: 44px;
+    padding: .65rem 1.1rem;
+    font-size: .82rem;
+    font-weight: 700;
+    line-height: 1.35;
+    max-width: 100%;
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    box-shadow: 0 10px 20px -16px rgba(24,90,57,.9);
+    transition: none;
+    transform: none!important;
+}
+.profile-redesign #appView .btn[hidden] {
+    display: none!important;
+}
+@media (hover:hover) and (pointer:fine) {
+    .profile-redesign #appView .btn.btn-primary:not(:disabled):hover {
+        background: linear-gradient(to bottom right,#22ADB6,#52B278)!important;
+        transform: none!important;
+    }
+}
+.profile-redesign #appView .btn.btn-primary:not(:disabled):active {
+    background: linear-gradient(to bottom right,#1C9AA2,#48A66D)!important;
+    transform: none!important;
+}
+.profile-redesign #appView .btn:focus-visible {
+    outline: 2px solid #087F83;
+    outline-offset: 3px;
+}
+.profile-redesign #appView .btn:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+}
+.profile-redesign #appView .account-inline summary>i:last-child {
+    transition: transform .24s ease;
+}
+.profile-redesign #appView .account-action {
+    transition: background-color .2s ease;
+}
+.profile-redesign #appView .account-inline[open] .inline-account-form {
+    animation: profileReveal11 .24s ease-out both;
+}
+.profile-redesign #appView .page-head,.profile-redesign #appView .store-hero,.profile-redesign #appView .profile-workspace .card {
+    animation: profileReveal11 .35s ease-out both;
+}
+@keyframes profileReveal11 {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@media(max-width:600px) {
+    .profile-redesign #appView .cover-actions .btn {
+        padding: .5rem .65rem;
+    }
+    .profile-redesign #appView .photo-actions .btn {
+        flex: 1 1 100%;
+    }
+}
+@media(prefers-reduced-motion:reduce) {
+    .profile-redesign #appView *, .profile-redesign #appView *::before,.profile-redesign #appView *::after {
+        animation: none!important;
+        transition: none!important;
+    }
+    .profile-redesign #appView .btn.btn-primary:hover,.profile-redesign #appView .btn.btn-primary:active {
+        transform: none!important;
+    }
+}
+.profile-redesign #appView .btn, .profile-redesign #appView .btn:hover, .profile-redesign #appView .btn:active {
+    animation: none!important;
+    transition: none!important;
+    transform: none!important;
+}
+.profile-redesign #appView .store-hero {
+    margin-bottom: 18px;
+    overflow: hidden;
+}
+.profile-redesign #appView .store-banner {
+    height: clamp(140px,12vw,220px);
+}
+.profile-redesign #appView .store-banner>img[hidden] {
+    display: none;
+}
+.profile-redesign #appView .store-hero-body {
+    display: grid;
+    grid-template-columns: auto minmax(0,1fr) minmax(0,auto);
+    gap: 20px;
+    align-items: center;
+    padding: 18px clamp(16px,2vw,30px) 24px;
+}
+.profile-redesign #appView .store-avatar-wrap {
+    align-self: start;
+    margin-top: -54px;
+    z-index: 1;
+}
+.profile-redesign #appView .store-avatar {
+    width: 104px;
+    height: 104px;
+    border-radius: 16px;
+}
+.profile-redesign #appView .store-identity h2 {
+    font-size: clamp(21px,2vw,30px);
+    line-height: 1.2;
+}
+.profile-redesign #appView .photo-actions {
+    justify-content: flex-end;
+    margin: 0;
+    max-width: 380px;
+}
+.profile-redesign #appView .photo-actions small {
+    text-align: right;
+}
+.profile-redesign #appView .store-stats {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    width: 100%;
+    max-width: none;
+    gap: clamp(10px,1.5vw,22px);
+    margin: 0 0 24px;
+    padding: 0;
+    border: 0;
+    text-align: left;
+}
+.profile-redesign #appView .store-stats>div {
+    display: grid;
+    grid-template-columns: auto minmax(0,1fr);
+    grid-template-rows: auto auto;
+    align-items: center;
+    column-gap: 14px;
+    row-gap: 3px;
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: clamp(12px,1.5vw,24px);
+    box-shadow: 0 4px 16px #123a2807;
+}
+.profile-redesign #appView .store-stats i {
+    grid-row: 1/3;
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    background: #e3f5f3;
+    color: #087f83;
+    font-size: 23px;
+}
+.profile-redesign #appView .store-stats>div:nth-child(2) i {
+    background: #fff3c8;
+    color: #9a7112;
+}
+.profile-redesign #appView .store-stats>div:nth-child(3) i {
+    background: #e7f2e8;
+    color: #43845b;
+}
+.profile-redesign #appView .store-stats b {
+    grid-column: 2;
+    grid-row: 2;
+    font-size: 26px;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+.profile-redesign #appView .store-stats span {
+    grid-column: 2;
+    grid-row: 1;
+    font-size: 13px;
+}
+.profile-redesign #appView .profile-workspace {
+    grid-template-columns: minmax(0,3fr) minmax(0,2fr);
+    align-items: start;
+    gap: clamp(16px,1.5vw,24px);
+}
+.profile-redesign #appView .profile-side {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    gap: 18px;
+    align-items: start;
+}
+.profile-redesign #appView .profile-side>.card {
+    width: 100%;
+    margin: 0;
+}
+.profile-redesign #appView .information-panel .form-grid {
+    grid-template-rows: none;
+    flex: none;
+}
+.profile-redesign #appView .description-field {
+    grid-row: auto;
+    min-height: 0;
+}
+.profile-redesign #appView .description-field textarea {
+    height: auto;
+    min-height: 120px;
+    flex: none;
+}
+.profile-redesign #appView .form-foot {
+    margin-top: 0;
+}
+@media(max-width:1100px) {
+    .profile-redesign #appView .profile-workspace {
+        grid-template-columns: minmax(0,1fr);
+    }
+    .profile-redesign #appView .profile-side {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+    .profile-redesign #appView .account-settings {
+        grid-column: 1/-1;
+    }
+    .profile-redesign #appView .store-hero-body {
+        grid-template-columns: auto minmax(0,1fr);
+    }
+    .profile-redesign #appView .photo-actions {
+        grid-column: 1/-1;
+        justify-content: flex-start;
+        max-width: none;
+    }
+    .profile-redesign #appView .photo-actions small {
+        text-align: left;
+    }
+}
+@media(max-width:600px) {
+    .profile-redesign #appView .store-hero-body {
+        gap: 12px;
+        padding: 14px 16px 18px;
+    }
+    .profile-redesign #appView .store-avatar {
+        width: 76px;
+        height: 76px;
+    }
+    .profile-redesign #appView .store-avatar-wrap {
+        margin-top: -36px;
+    }
+    .profile-redesign #appView .store-stats {
+        gap: 8px;
+    }
+    .profile-redesign #appView .store-stats>div {
+        grid-template-columns: minmax(0,1fr);
+        grid-template-rows: auto auto auto;
+        justify-items: center;
+        text-align: center;
+        padding: 10px 5px;
+        gap: 5px;
+    }
+    .profile-redesign #appView .store-stats i {
+        grid-row: 1;
+        grid-column: 1;
+        width: 32px;
+        height: 32px;
+        font-size: 17px;
+    }
+    .profile-redesign #appView .store-stats b {
+        grid-row: 2;
+        grid-column: 1;
+        font-size: 21px;
+    }
+    .profile-redesign #appView .store-stats span {
+        grid-row: 3;
+        grid-column: 1;
+        font-size: 11px;
+    }
+    .profile-redesign #appView .profile-side {
+        grid-template-columns: minmax(0,1fr);
+    }
+}
+body.profile-redesign {
+    --profile-width: min(1320px,calc(100% - 48px));
+    font-size: 14px;
+}
+body.profile-redesign #appView {
+    font-size: 14px;
+    padding-bottom: 28px;
+}
+.profile-redesign #appView .page-head {
+    min-height: 0;
+    padding: 16px 22px;
+    margin-bottom: 16px;
+    gap: 12px;
+}
+.profile-redesign #appView .page-head h1 {
+    font-size: 26px;
+    line-height: 1.2;
+}
+.profile-redesign #appView .page-head p {
+    font-size: 13px;
+}
+.profile-redesign #appView .store-banner {
+    height: 150px;
+}
+.profile-redesign #appView .store-hero {
+    margin-bottom: 16px;
+}
+.profile-redesign #appView .store-hero-body {
+    padding: 14px 20px 18px;
+    gap: 16px;
+}
+.profile-redesign #appView .store-avatar {
+    width: 88px;
+    height: 88px;
+}
+.profile-redesign #appView .store-avatar-wrap {
+    margin-top: -44px;
+}
+.profile-redesign #appView .store-identity h2 {
+    font-size: 23px;
+}
+.profile-redesign #appView .store-stats {
+    gap: 16px;
+    margin-bottom: 16px;
+}
+.profile-redesign #appView .store-stats>div {
+    padding: 12px 16px;
+    column-gap: 12px;
+}
+.profile-redesign #appView .store-stats i {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+}
+.profile-redesign #appView .store-stats b {
+    font-size: 23px;
+}
+.profile-redesign #appView .profile-workspace,.profile-redesign #appView .profile-side {
+    gap: 16px;
+}
+.profile-redesign #appView .card {
+    padding: 18px;
+}
+.profile-redesign #appView .card-title {
+    font-size: 16px;
+}
+.profile-redesign #appView .card-head {
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+}
+.profile-redesign #appView .form-grid {
+    gap: 12px 16px;
+    margin-bottom: 16px;
+}
+.profile-redesign #appView .field {
+    gap: 5px;
+    font-size: 13px;
+}
+.profile-redesign #appView .field input,.profile-redesign #appView .field textarea {
+    min-height: 40px;
+    padding: 8px 11px;
+    font-size: 14px;
+}
+.profile-redesign #appView .description-field textarea {
+    min-height: 96px;
+}
+.profile-redesign #appView .form-foot {
+    padding-top: 12px;
+}
+.profile-redesign #appView .account-row {
+    min-height: 48px;
+    padding: 8px 0;
+}
+.profile-redesign #appView .account-row>i:first-child {
+    padding: 8px;
+    font-size: 16px;
+}
+.profile-redesign #appView .switch-row,.profile-redesign #appView .location-card {
+    padding: 12px;
+}
+@media(min-width:992px) {
+    .profile-redesign #appView .profile-workspace {
+        grid-template-columns: minmax(0,3fr) minmax(0,2fr);
+    }
+    .profile-redesign #appView .profile-side {
+        grid-template-columns: minmax(0,1fr);
+    }
+}
+@media(max-width:767px) {
+    body.profile-redesign {
+        --profile-width: calc(100% - 24px);
+    }
+    .profile-redesign #appView .page-head {
+        padding: 16px;
+    }
+    .profile-redesign #appView .page-head h1 {
+        font-size: 23px;
+    }
+    .profile-redesign #appView .store-banner {
+        height: 130px;
+    }
+    .profile-redesign #appView .card {
+        padding: 16px;
+    }
+    .profile-redesign #appView .field input,.profile-redesign #appView .field textarea {
+        font-size: 16px;
+    }
+}
+@media(max-width:600px) {
+    .profile-redesign #appView .store-avatar {
+        width: 76px;
+        height: 76px;
+    }
+    .profile-redesign #appView .store-avatar-wrap {
+        margin-top: -36px;
+    }
+    .profile-redesign #appView .store-hero-body {
+        padding: 12px 14px 16px;
+        gap: 12px;
+    }
+    .profile-redesign #appView .store-stats {
+        gap: 8px;
+    }
+    .profile-redesign #appView .store-stats>div {
+        padding: 10px 4px;
+        gap: 5px;
+    }
+    .profile-redesign #appView .store-stats i {
+        width: 32px;
+        height: 32px;
+        font-size: 17px;
+    }
+    .profile-redesign #appView .store-stats b {
+        font-size: 21px;
+    }
+}
+@media(max-width:359px) {
+    .profile-redesign #appView .store-hero-body {
+        grid-template-columns: minmax(0,1fr);
+    }
+}
+body.profile-redesign .form-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+body.profile-redesign .profile-feedback {
+    flex: 1 1 180px;
+    min-width: 0;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+body.profile-redesign .profile-feedback-success {
+    color: #16835d;
+    font-weight: 600;
+}
+body.profile-redesign .profile-feedback-error {
+    color: #b42323;
+}
+body.profile-redesign .profile-feedback [hidden] {
+    display: none!important;
+}
+body.profile-redesign .form-foot > button {
+    flex-shrink: 0;
+    max-width: 100%;
+}
+body.profile-redesign #appView .local-feedback {
+    font-size: 12px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+    max-width: 100%;
+    flex-basis: 100%;
+}
+body.profile-redesign #appView .local-feedback[hidden],body.profile-redesign #appView [data-dismiss-success][hidden] {
+    display: none!important;
+}
+body.profile-redesign #appView .cover-actions {
+    flex-wrap: wrap;
+    max-width: calc(100% - 24px);
+}
+body.profile-redesign #appView .cover-actions .local-feedback {
+    background: #fff;
+    border-radius: 4px;
+    padding: 3px 7px;
+    color: #24564d;
+}
+body.profile-redesign #appView .cover-actions .profile-feedback-error {
+    color: #b42323;
+}
+body.profile-redesign #appView .cover-actions .profile-feedback-success {
+    color: #16835d;
+}
+@media (min-width: 992px) {
+    body.profile-redesign #appView {
+        width: var(--profile-width);
+        max-width: none;
+        font-size: 14px;
+        padding-bottom: 24px;
+    }
+    .profile-redesign #appView .page-head {
+        padding: 10px 16px;
+        margin-bottom: 12px;
+        gap: 10px;
+    }
+    .profile-redesign #appView .page-head h1 {
+        font-size: 22px;
+        margin: 3px 0;
+    }
+    .profile-redesign #appView .page-eyebrow {
+        padding: 3px 7px;
+    }
+    .profile-redesign #appView .store-banner {
+        height: 110px;
+    }
+    .profile-redesign #appView .store-hero {
+        margin-bottom: 12px;
+    }
+    .profile-redesign #appView .store-hero-body {
+        padding: 10px 16px 12px;
+        gap: 12px;
+        grid-template-columns: auto minmax(0,1fr) minmax(0,auto);
+    }
+    .profile-redesign #appView .store-avatar {
+        width: 72px;
+        height: 72px;
+    }
+    .profile-redesign #appView .store-avatar-wrap {
+        margin-top: -32px;
+    }
+    .profile-redesign #appView .store-identity h2 {
+        font-size: 20px;
+    }
+    .profile-redesign #appView .photo-actions {
+        grid-column: auto;
+        max-width: 340px;
+        justify-content: flex-end;
+    }
+    .profile-redesign #appView .store-stats {
+        gap: 12px;
+        margin-bottom: 12px;
+    }
+    .profile-redesign #appView .store-stats>div {
+        padding: 9px 12px;
+        column-gap: 10px;
+    }
+    .profile-redesign #appView .store-stats i {
+        width: 34px;
+        height: 34px;
+        font-size: 18px;
+    }
+    .profile-redesign #appView .store-stats b {
+        font-size: 20px;
+    }
+    .profile-redesign #appView .profile-workspace,.profile-redesign #appView .profile-side {
+        gap: 12px;
+    }
+    .profile-redesign #appView .card {
+        padding: 14px;
+    }
+    .profile-redesign #appView .card-head {
+        margin-bottom: 9px;
+        padding-bottom: 8px;
+    }
+    .profile-redesign #appView .card-title {
+        font-size: 15px;
+    }
+    .profile-redesign #appView .form-grid {
+        gap: 9px 12px;
+        margin-bottom: 12px;
+    }
+    .profile-redesign #appView .field input,.profile-redesign #appView .field textarea {
+        min-height: 36px;
+        padding: 6px 10px;
+    }
+    .profile-redesign #appView .description-field textarea {
+        min-height: 80px;
+    }
+    .profile-redesign #appView .section-divider {
+        padding-top: 10px;
+        margin-top: 2px;
+    }
+    .profile-redesign #appView .form-foot {
+        padding-top: 9px;
+    }
+    .profile-redesign #appView .account-row {
+        min-height: 44px;
+        padding: 6px 0;
+        gap: 9px;
+    }
+    .profile-redesign #appView .switch-row,.profile-redesign #appView .location-card {
+        padding: 9px;
+    }
+    .profile-redesign #appView .mini-note {
+        margin-top: 8px;
+    }
+}
+@media (min-width:992px) and (max-width:1100px) {
+    .profile-redesign #appView .store-hero-body {
+        grid-template-columns: auto minmax(0,1fr);
+    }
+    .profile-redesign #appView .photo-actions {
+        grid-column: 1/-1;
+        justify-content: flex-start;
+        max-width: none;
+    }
+}
+body.profile-redesign {
+    --profile-width: calc(100% - clamp(24px, 3.6vw, 64px));
+}
+body.profile-redesign .seller-content {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    padding-inline: 0;
+    margin-inline: 0;
+}
+body.profile-redesign #appView, body.profile-redesign .navbar-custom{
+    box-sizing: border-box;
+    width: var(--profile-width);
+    max-width: none;
+    min-width: 0;
+    margin-inline: auto;
+}
+body.profile-redesign #appView {
+    padding-inline: 0;
+}
+@media(max-width:767px) {
+    body.profile-redesign {
+        --profile-width: calc(100% - 24px);
+    }
+}
+.profile-redesign #appView .pickup-map-placeholder {
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 7px;
+    padding: 16px;
+    border: 1px dashed #9bcac4;
+    border-radius: 8px;
+    background: linear-gradient(135deg,#e9f6f4,#f7f9f6);
+    color: #315c54;
+}
+.profile-redesign #appView .pickup-map-placeholder>i {
+    font-size: 30px;
+    color: #087f83;
+}
+.profile-redesign #appView .pickup-map-placeholder small {
+    font-size: 12px;
+    max-width: 260px;
+}
+.profile-redesign #appView .pickup-fields {
+    display: grid;
+    gap: 10px;
+    margin-top: 12px;
+    min-width: 0;
+}
+.profile-redesign #appView .pickup-fields textarea {
+    resize: vertical;
+    width: 100%;
+    min-height: 64px;
+}
+.profile-redesign #appView .pickup-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+}
+.profile-redesign #appView .pickup-actions .local-feedback {
+    flex: 1 1 120px;
+}
+.profile-redesign #appView .profile-workspace {
+    align-items: start;
+}
+.profile-redesign #appView .information-panel {
+    align-self: start;
+}
+@media(min-width:992px) {
+    .profile-redesign #appView .profile-workspace {
+        grid-template-columns: minmax(0,3fr) minmax(0,2fr);
+    }
+}
+@media(min-width:601px) and (max-width:991px) {
+    .profile-redesign #appView .profile-side .location-panel {
+        grid-column: 1/-1;
+        grid-row: 1;
+    }
+}
+.profile-redesign #appView .profile-workspace {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    gap: 12px;
+    align-items: start;
+}
+.profile-redesign #appView .profile-workspace>.card {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+}
+.profile-redesign #appView .status-panel {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    gap: 8px;
+}
+.profile-redesign #appView .status-panel .card-head {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+.profile-redesign #appView .status-panel .mini-note {
+    margin: 0;
+}
+.profile-redesign #appView .status-panel .switch-row {
+    min-width: 0;
+}
+.profile-redesign #appView .account-settings {
+    min-width: 0;
+}
+.profile-redesign #appView .account-inline summary {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 48px;
+}
+.profile-redesign #appView .account-inline summary>div {
+    flex: 1;
+    min-width: 0;
+}
+.profile-redesign #appView .inline-account-form {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+}
+.profile-redesign #appView .inline-account-form>* {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+.profile-redesign #appView .inline-account-form .field input {
+    width: 100%;
+    min-width: 0;
+}
+.profile-redesign #appView .account-inline:not([open])>.inline-account-form {
+    display: none;
+}
+.profile-redesign #appView .information-panel .form-grid {
+    grid-template-rows: none;
+    align-content: start;
+    flex: 1 1 auto;
+}
+.profile-redesign #appView .form-foot {
+    margin-top: auto;
+}
+.profile-redesign #appView .pickup-actions {
+    margin-top: 12px;
+}
+@media(min-width:992px) {
+    .profile-redesign #appView .profile-workspace {
+        grid-template-columns: minmax(0,3fr) minmax(0,2fr);
+    }
+    .profile-redesign #appView .status-panel {
+        grid-column: 1/-1;
+        grid-row: 1;
+        grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+        align-items: center;
+        column-gap: 20px;
+    }
+    .profile-redesign #appView .status-panel .mini-note {
+        grid-column: 1;
+        grid-row: 2;
+    }
+    .profile-redesign #appView .status-panel .switch-row {
+        grid-column: 2;
+        grid-row: 1/3;
+    }
+    .profile-redesign #appView .status-panel .local-feedback {
+        grid-column: 2;
+    }
+    .profile-redesign #appView .information-panel {
+        grid-column: 1;
+        grid-row: 2;
+        align-self: stretch;
+    }
+    .profile-redesign #appView .location-panel {
+        grid-column: 2;
+        grid-row: 2;
+        align-self: stretch;
+    }
+    .profile-redesign #appView .account-settings {
+        grid-column: 1/-1;
+        grid-row: 3;
+        display: grid;
+        grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+        column-gap: 24px;
+        align-items: start;
+    }
+    .profile-redesign #appView .account-settings>.card-head {
+        grid-column: 1/-1;
+    }
+    .profile-redesign #appView .account-settings>.account-row {
+        grid-column: 1;
+        grid-row: 2/5;
+        align-self: start;
+        background: #f5faf8;
+        padding: 14px;
+        border-radius: 8px;
+    }
+    .profile-redesign #appView .account-settings>.account-inline {
+        grid-column: 2;
+    }
+    .profile-redesign #appView .account-settings>.account-inline:nth-of-type(1) {
+        grid-row: 2;
+    }
+    .profile-redesign #appView .account-settings>.account-inline:nth-of-type(2) {
+        grid-row: 3;
+    }
+    .profile-redesign #appView .account-settings>.account-inline:nth-of-type(3) {
+        grid-row: 4;
+    }
+}
+@media(max-width:991px) {
+    .profile-redesign #appView .profile-workspace>.card {
+        grid-column: 1/-1;
+        grid-row: auto;
+    }
+}
+.profile-redesign #appView .store-hero {
+    overflow: visible;
+}
+.profile-redesign #appView .store-banner {
+    border-radius: inherit;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    overflow: hidden;
+}
+.profile-redesign #appView .store-hero-body {
+    grid-template-columns: auto minmax(0,1fr);
+}
+.profile-redesign #appView .store-avatar-wrap {
+    z-index: 5;
+}
+.profile-redesign #appView .avatar-camera {
+    position: absolute;
+    right: -5px;
+    bottom: -5px;
+    width: 36px;
+    height: 36px;
+    border: 2px solid white;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg,#29BCC6,#5FBE84);
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    padding: 0;
+    box-shadow: none;
+    transition: none;
+    transform: none;
+}
+.profile-redesign #appView .avatar-menu {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0;
+    width: 200px;
+    max-width: calc(100vw - 48px);
+    padding: 5px;
+    background: white;
+    border: 1px solid #d6e1dc;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px #123a2820;
+    z-index: 10;
+}
+.profile-redesign #appView .avatar-menu-action {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    width: 100%;
+    padding: 10px;
+    border: 0;
+    background: white;
+    color: #244638;
+    text-align: left;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    border-radius: 5px;
+    white-space: normal;
+}
+.profile-redesign #appView .avatar-menu-action:hover {
+    background: #edf7f4;
+}
+.profile-redesign #appView #photoRemove {
+    color: #b42323;
+}
+.profile-redesign #appView .avatar-menu[hidden],.profile-redesign #appView .avatar-menu-action[hidden] {
+    display: none!important;
+}
+.profile-redesign #appView .avatar-feedback {
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+@media(max-width:600px) {
+    .profile-redesign #appView .avatar-camera {
+        width: 44px;
+        height: 44px;
+    }
+}
+@media(max-width:359px) {
+    .profile-redesign #appView .store-hero-body {
+        grid-template-columns: minmax(0,1fr);
+    }
+}
+.profile-redesign #appView .hero-status {
+    min-width: 0;
+    display: grid;
+    gap: 5px;
+    grid-column: 1/-1;
+    align-self: center;
+}
+.profile-redesign #appView .hero-status .switch-row {
+    margin: 0;
+    min-width: 0;
+    gap: 12px;
+    padding: 10px 12px;
+}
+.profile-redesign #appView .hero-status .switch-row>span:first-child {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+.profile-redesign #appView .hero-status .local-feedback {
+    overflow-wrap: anywhere;
+}
+.profile-redesign #appView .pickup-search {
+    margin-bottom: 10px;
+}
+.profile-redesign #appView .pickup-search input:disabled {
+    opacity: 1;
+    cursor: not-allowed;
+    background: #f4f7f6;
+}
+.profile-redesign #appView .location-panel .pickup-actions {
+    margin-top: auto;
+    padding-top: 12px;
+}
+.profile-redesign #appView .location-panel .pickup-fields {
+    margin-bottom: 8px;
+}
+.profile-redesign #appView .account-settings>.account-row {
+    overflow-wrap: anywhere;
+}
+@media(min-width:992px) {
+    .profile-redesign #appView .store-hero-body {
+        grid-template-columns: auto minmax(0,1fr) minmax(220px,300px);
+    }
+    .profile-redesign #appView .hero-status {
+        grid-column: 3;
+    }
+    .profile-redesign #appView .information-panel,.profile-redesign #appView .location-panel {
+        grid-row: 1;
+    }
+    .profile-redesign #appView .account-settings {
+        grid-row: 2;
+        grid-template-columns: minmax(0,2fr) minmax(0,3fr);
+    }
+}
+@media(max-width:991px) {
+    .profile-redesign #appView .hero-status {
+        grid-column: 1/-1;
+    }
+}
+.profile-redesign #appView .account-inline summary {
+    cursor: pointer;
+    border-radius: 8px;
+    padding: 10px 8px;
+    list-style: none;
+}
+.profile-redesign #appView .account-inline summary::-webkit-details-marker {
+    display: none;
+}
+.profile-redesign #appView .account-inline[open] summary {
+    background: #edf7f4;
+    border-bottom-color: transparent;
+}
+.profile-redesign #appView .account-inline[open] summary.danger-row {
+    background: #fff3f1;
+}
+.profile-redesign #appView .account-inline[open] .inline-account-form {
+    animation: none;
+    background: #fff;
+    border: 1px solid #dce6e1;
+    border-radius: 10px;
+    padding: 16px;
+    gap: 12px;
+    margin: 8px 0 12px;
+}
+.profile-redesign #appView .inline-account-form .field {
+    gap: 6px;
+}
+.profile-redesign #appView .inline-account-form .field input {
+    box-sizing: border-box;
+}
+.profile-redesign #appView .account-warning,.profile-redesign #appView .account-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    background: #edf7f4;
+    color: #315c54;
+}
+.profile-redesign #appView .account-warning {
+    background: #fff3f1;
+    color: #a52a2a;
+}
+.profile-redesign #appView .account-warning strong {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+.profile-redesign #appView .account-warning p,.profile-redesign #appView .account-info p {
+    font-size: 13px;
+    line-height: 1.5;
+}
+.profile-redesign #appView .account-warning>i,.profile-redesign #appView .account-info>i {
+    flex: none;
+    font-size: 17px;
+}
+.profile-redesign #appView .inline-actions {
+    border-top: 1px solid #e3ebe7;
+    padding-top: 12px;
+    margin-top: 2px;
+    align-items: center;
+}
+.profile-redesign #appView .inline-actions .btn.account-cancel {
+    background: #fff!important;
+    color: #315c54!important;
+    border: 1px solid #cbdad4!important;
+    box-shadow: none!important;
+}
+.profile-redesign #appView .inline-actions .btn.account-delete {
+    background: #b42323!important;
+    color: white!important;
+    border: 1px solid #b42323!important;
+    box-shadow: none!important;
+}
+.profile-redesign #appView .address-hint {
+    font-size: 12px;
+    font-weight: 400;
+    color: #61736b;
+    line-height: 1.5;
+}
+.profile-redesign #appView .account-settings {
+    row-gap: 10px;
+}
+.profile-redesign #appView .account-settings>.account-row {
+    border: 1px solid #dce8e3;
+    background: #f5faf8;
+    padding: 16px;
+    align-items: flex-start;
+}
+.profile-redesign #appView .account-inline {
+    min-width: 0;
+    border: 1px solid #dce6e1;
+    border-radius: 10px;
+    background: white;
+    overflow: visible;
+    margin: 0;
+}
+.profile-redesign #appView .account-inline summary {
+    min-height: 60px;
+    padding: 10px 12px;
+    gap: 12px;
+    border: 0;
+    box-sizing: border-box;
+}
+.profile-redesign #appView .account-inline summary>i:first-child {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    flex: none;
+    border-radius: 9px;
+}
+.profile-redesign #appView .account-inline summary strong {
+    font-size: 14px;
+    line-height: 1.4;
+}
+.profile-redesign #appView .account-inline summary small {
+    font-size: 12px;
+    line-height: 1.5;
+}
+.profile-redesign #appView .account-inline[open] summary {
+    border-radius: 9px 9px 0 0;
+}
+.profile-redesign #appView .account-inline[open] .inline-account-form {
+    border: 0;
+    border-top: 1px solid #dce6e1;
+    border-radius: 0 0 9px 9px;
+    margin: 0;
+    padding: 16px;
+    gap: 14px;
+    background: white;
+}
+.profile-redesign #appView .account-info,.profile-redesign #appView .account-warning {
+    padding: 12px;
+    border-radius: 8px;
+    align-items: flex-start;
+}
+.profile-redesign #appView .account-info strong,.profile-redesign #appView .account-warning strong {
+    display: block;
+    font-size: 13px;
+    margin: 0 0 4px;
+}
+.profile-redesign #appView .account-info p,.profile-redesign #appView .account-warning p {
+    margin: 0;
+    line-height: 1.55;
+}
+.profile-redesign #appView .inline-account-form .field input {
+    min-height: 40px;
+    background: #fff;
+    border: 1px solid #cddbd5;
+    border-radius: 8px;
+}
+.profile-redesign #appView .inline-account-form .field input:focus {
+    outline: 2px solid #087f83;
+    outline-offset: 1px;
+}
+.profile-redesign #appView .inline-actions {
+    gap: 10px;
+    padding-top: 14px;
+}
+.profile-redesign #appView .inline-actions .btn {
+    min-height: 40px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    transition: none;
+    transform: none;
+    box-shadow: none;
+}
+@media(max-width:600px) {
+    .profile-redesign #appView .inline-actions .btn {
+        min-height: 44px;
+    }
+    .profile-redesign #appView .account-inline[open] .inline-account-form {
+        padding: 12px;
+    }
+}
+.profile-redesign #appView .store-avatar {
+    border-radius: 50%;
+    background: #dbf1f1;
+    color: #159da4;
+    overflow: hidden;
+}
+.profile-redesign #appView .store-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+}
+.profile-redesign #appView .hero-status .switch-row input#tokoAktif {
+    appearance: none;
+    -webkit-appearance: none;
+    display: block;
+    box-sizing: border-box;
+    flex: 0 0 auto;
+    width: 2.75rem;
+    min-width: 2.75rem;
+    max-width: 2.75rem;
+    height: 1.5rem;
+    min-height: 1.5rem;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    border-radius: 999px;
+    background: #D1D5DB;
+    position: relative;
+    cursor: pointer;
+    transition: background-color .2s ease;
+}
+.profile-redesign #appView .hero-status .switch-row input#tokoAktif::before {
+    content: "";
+    position: absolute;
+    top: .1875rem;
+    left: .1875rem;
+    width: 1.125rem;
+    height: 1.125rem;
+    border-radius: 50%;
+    background: #fff;
+    transform: translateX(0);
+    transition: transform .2s ease;
+}
+.profile-redesign #appView .hero-status .switch-row input#tokoAktif:checked {
+    background: #2EC4CD;
+}
+.profile-redesign #appView .hero-status .switch-row input#tokoAktif:checked::before {
+    transform: translateX(1.25rem);
+}
+.profile-redesign #appView .hero-status .switch-row input#tokoAktif:focus-visible {
+    outline: 2px solid #246443;
+    outline-offset: 3px;
+}
+@media (prefers-reduced-motion:reduce) {
+    .profile-redesign #appView .hero-status .switch-row input#tokoAktif,.profile-redesign #appView .hero-status .switch-row input#tokoAktif::before {
+        transition: none;
+    }
+}
+.profile-redesign #appView .profile-page-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0 0 18px;
+    color: inherit;
+}
+.profile-redesign #appView .profile-workspace {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: stretch;
+}
+.profile-redesign #appView .profile-workspace>.card {
+    width: 100%;
+    min-width: 0;
+    display: block;
+    padding: 24px;
+    border-radius: 16px;
+    height: auto;
+}
+.profile-redesign #appView .card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+.profile-redesign #appView .store-hero .store-stats {
+    margin: 0;
+    padding: 16px 24px;
+    border-top: 1px solid #e0e9e5;
+    gap: 12px;
+}
+.profile-redesign #appView .store-hero .compact-stat {
+    border: 0;
+    box-shadow: none;
+    background: transparent;
+}
+.profile-redesign #appView .store-hero .store-banner {
+    height: 110px;
+    min-height: 110px;
+}
+.profile-redesign #appView .profile-edit,.profile-redesign #appView .profile-cancel {
+    border: 1px solid #cbdad4;
+    background: white;
+    color: #315c54;
+    border-radius: 8px;
+    padding: 9px 15px;
+    white-space: nowrap;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+.profile-redesign #appView .profile-value {
+    display: block;
+    font-weight: 500;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    padding: 4px 0;
+    color: inherit;
+}
+.profile-redesign #appView .profile-workspace>.card:not(.is-editing):not(.account-settings) .field :is(input,textarea),.profile-redesign #appView .location-panel:not(.is-editing) :is(.pickup-search,.pickup-map-placeholder,.address-hint),.profile-redesign #appView .is-editing .profile-value,.profile-redesign #appView .is-editing .profile-edit {
+    display: none!important;
+}
+.profile-redesign #appView .profile-workspace>.card:not(.is-editing) :is(.form-foot,.pickup-actions) :is(button,.profile-cancel) {
+    display: none!important;
+}
+.profile-redesign #appView .profile-workspace .form-section {
+    display: none;
+}
+.profile-redesign #appView .profile-workspace .form-grid,.profile-redesign #appView .pickup-fields {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 18px;
+}
+.profile-redesign #appView .account-settings>.account-row,.profile-redesign #appView .account-settings>details {
+    margin-bottom: 10px;
+    width: 100%;
+}
+.profile-redesign #appView .hours-fields {
+    margin-bottom: 12px;
+}
+@media(max-width:600px) {
+    .profile-redesign #appView .profile-workspace>.card {
+        padding: 16px;
+    }
+    .profile-redesign #appView .profile-workspace .form-grid,.profile-redesign #appView .pickup-fields {
+        grid-template-columns: minmax(0,1fr);
+    }
+    .profile-redesign #appView .store-hero .store-stats {
+        padding: 12px;
+        gap: 4px;
+    }
+}

@@ -1,0 +1,31 @@
+html:root body:is(.seller-app, :not(.seller-app)):is(body,#merchant-motion-scope):is(body,#merchant-motion-scope):is(body,#merchant-motion-scope) :is(button, input[type="submit"], input[type="button"], input[type="reset"], [role="button"], a.btn, a.sp-primary, a.sp-manage, a.sf-reset, a.edit-quality-link, a.pk-quiet, a.action-item, a.cart-link, a.profile-link, .sf-pill, .avatar-menu-action, .account-action, .switch-row) {
+    animation: none !important;
+    transform: none !important;
+    translate: none !important;
+    scale: none !important;
+    transition: filter 160ms ease, background-color 160ms ease, color 160ms ease, border-color 160ms ease, box-shadow 160ms ease !important;
+}
+@media (hover: hover) and (pointer: fine) {
+    html:root body:is(.seller-app, :not(.seller-app)):is(body,#merchant-motion-scope):is(body,#merchant-motion-scope):is(body,#merchant-motion-scope) :is(button, input[type="submit"], input[type="button"], input[type="reset"], [role="button"], a.btn, a.sp-primary, a.sp-manage, a.sf-reset, a.edit-quality-link, a.pk-quiet, a.action-item, a.cart-link, a.profile-link, .sf-pill, .avatar-menu-action, .account-action, .switch-row):hover:not(:disabled):not([aria-disabled="true"]):not(.disabled) {
+        filter: brightness(.96) !important;
+    }
+}
+html:root body:is(.seller-app, :not(.seller-app)):is(body,#merchant-motion-scope):is(body,#merchant-motion-scope):is(body,#merchant-motion-scope) :is(button, input[type="submit"], input[type="button"], input[type="reset"], [role="button"], a.btn, a.sp-primary, a.sp-manage, a.sf-reset, a.edit-quality-link, a.pk-quiet, a.action-item, a.cart-link, a.profile-link, .sf-pill, .avatar-menu-action, .account-action, .switch-row):active:not(:disabled):not([aria-disabled="true"]):not(.disabled) {
+    filter: brightness(.90) !important;
+}
+html:root body:is(.seller-app, :not(.seller-app)):is(body,#merchant-motion-scope):is(body,#merchant-motion-scope):is(body,#merchant-motion-scope) :is(button, input[type="submit"], input[type="button"], input[type="reset"], [role="button"], a.btn, a.sp-primary, a.sp-manage, a.sf-reset, a.edit-quality-link, a.pk-quiet, a.action-item, a.cart-link, a.profile-link, .sf-pill, .avatar-menu-action, .account-action, .switch-row):focus-visible {
+    outline: 2px solid #159da5 !important;
+    outline-offset: 3px;
+}
+html:root body:is(.seller-app, :not(.seller-app)):is(body,#merchant-motion-scope):is(body,#merchant-motion-scope):is(body,#merchant-motion-scope) :is(button, input[type="submit"], input[type="button"], input[type="reset"], [role="button"], a.btn, a.sp-primary, a.sp-manage, a.sf-reset, a.edit-quality-link, a.pk-quiet, a.action-item, a.cart-link, a.profile-link, .sf-pill, .avatar-menu-action, .account-action, .switch-row):is(:disabled,[aria-disabled="true"],.disabled) {
+    filter: none !important;
+}
+html:root body:is(.seller-app, :not(.seller-app)):is(body,#merchant-motion-scope):is(body,#merchant-motion-scope):is(body,#merchant-motion-scope) :is(button, input[type="submit"], input[type="button"], input[type="reset"], [role="button"], a.btn, a.sp-primary, a.sp-manage, a.sf-reset, a.edit-quality-link, a.pk-quiet, a.action-item, a.cart-link, a.profile-link, .sf-pill, .avatar-menu-action, .account-action, .switch-row) :is(i:not(.spinner-border):not(.spinner-grow),.profile-placeholder,.profile-placeholder img) {
+    transform: none !important;
+    transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease !important;
+}
+@media (prefers-reduced-motion: reduce) {
+    html:root body:is(.seller-app, :not(.seller-app)):is(body,#merchant-motion-scope):is(body,#merchant-motion-scope):is(body,#merchant-motion-scope) :is(button, input[type="submit"], input[type="button"], input[type="reset"], [role="button"], a.btn, a.sp-primary, a.sp-manage, a.sf-reset, a.edit-quality-link, a.pk-quiet, a.action-item, a.cart-link, a.profile-link, .sf-pill, .avatar-menu-action, .account-action, .switch-row), html:root body:is(.seller-app, :not(.seller-app)):is(body,#merchant-motion-scope):is(body,#merchant-motion-scope):is(body,#merchant-motion-scope) :is(button, input[type="submit"], input[type="button"], input[type="reset"], [role="button"], a.btn, a.sp-primary, a.sp-manage, a.sf-reset, a.edit-quality-link, a.pk-quiet, a.action-item, a.cart-link, a.profile-link, .sf-pill, .avatar-menu-action, .account-action, .switch-row) :is(i,.profile-placeholder) {
+        transition: none !important;
+    }
+}

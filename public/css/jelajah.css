@@ -1,0 +1,972 @@
+
+.jelajah-page {
+    width: 100%;
+    max-width: 75rem;
+    margin: 0 auto;
+    padding: 0.9375rem 0.75rem 4.375rem;
+    background: #FAFBF8;
+    color: #243D2E;
+}
+
+.jelajah-page *,
+.jelajah-page *::before,
+.jelajah-page *::after {
+    box-sizing: border-box;
+}
+
+.jelajah-heading {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    width: 100%;
+    min-height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 1.5rem 0 0.5rem;
+    margin-bottom: 0.3125rem;
+}
+
+.jelajah-heading-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-left: 0;
+    text-align: left;
+}
+
+.jelajah-heading-text {
+    flex: 1;
+    min-width: 0;
+    position: relative;
+    z-index: 2;
+}
+
+.jelajah-heading-image {
+    width: clamp(18rem, 35vw, 26rem);
+    aspect-ratio: 1;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-right: 1rem;
+    background: transparent;
+}
+
+.jelajah-heading-image::before {
+    content: "";
+    position: absolute;
+    width: 96%;
+    height: 96%;
+    border-radius: 50%;
+    background: #E5F2E7;
+    z-index: 0;
+}
+
+.jelajah-heading-image::after {
+    content: "";
+    position: absolute;
+    width: 73%;
+    height: 73%;
+    border-radius: 50%;
+    background: #D0E9D5;
+    z-index: 1;
+}
+
+.jelajah-heading-image img {
+    display: block;
+    position: relative;
+    z-index: 2;
+    width: 115%;
+    max-width: 23rem;
+    height: auto;
+    object-fit: contain;
+}
+
+.section-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #25845A;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    margin-bottom: 0.7rem;
+}
+
+.welcome-logo {
+    width: 2rem;
+    height: 2rem;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.logo-pangan {
+    color: #006D3B;
+}
+
+.logo-ku {
+    color: #2EC5CE;
+}
+
+.jelajah-heading-content h1 {
+    color: #FCD34D;
+    font-size: clamp(2.8rem, 5vw, 4.5rem);
+    font-weight: 800;
+    line-height: 1.08;
+    margin: 0 0 0.7rem;
+}
+
+.jelajah-heading-content h1 span {
+    display: block;
+    color: #2EC5CE;
+}
+
+.jelajah-heading-content p {
+    max-width: 34rem;
+    color: #748177;
+    font-size: 1rem;
+    line-height: 1.7;
+    margin: 0 0 0.8rem;
+}
+
+.jelajah-search-section {
+    margin-top: 0;
+    padding-top: 0;
+    margin-bottom: 1.5625rem;
+}
+
+.jelajah-search-box {
+    width: 100%;
+    height: 3.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.8125rem;
+    padding: 0 1.125rem;
+    background: #FFFFFF;
+    border: 0.0625rem solid #E5EEEE;
+    border-radius: 0.75rem;
+    box-shadow: 0 0.3125rem 1.25rem rgba(38, 80, 80, 0.04);
+    transition: 0.2s ease;
+}
+
+.jelajah-search-box:focus-within {
+    border-color: #2EC4CD;
+    box-shadow: 0 0 0 0.1875rem rgba(46, 196, 205, 0.10);
+}
+
+.jelajah-search-box > i {
+    color: #2EC4CD;
+    font-size: 1.1875rem;
+}
+
+.jelajah-search-box input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #263238;
+    font-size: 0.875rem;
+}
+
+.jelajah-search-box input::placeholder {
+    color: #A3ADB1;
+}
+
+.jelajah-search-box button {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 1.875rem;
+    height: 1.875rem;
+    border: none;
+    border-radius: 50%;
+    background: #F1F5F5;
+    color: #718087;
+    cursor: pointer;
+}
+
+.jelajah-search-box button.show {
+    display: flex;
+}
+
+.jelajah-filter-section {
+    padding: 1.5625rem;
+    margin-bottom: 2.625rem;
+    background: #FFFFFF;
+    border: 0.0625rem solid #EAF0F0;
+    border-radius: 0.9375rem;
+    box-shadow: 0 0.375rem 1.5625rem rgba(38, 80, 80, 0.035);
+}
+
+.jelajah-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.9375rem;
+    margin-bottom: 1.6875rem;
+}
+
+.filter-eyebrow,
+.products-eyebrow {
+    display: block;
+    margin-bottom: 0.4375rem;
+    color: #2EC4CD;
+    font-size: 0.625rem;
+    font-weight: 800;
+    letter-spacing: 0.09375rem;
+}
+
+.jelajah-section-heading h2,
+.products-heading h2 {
+    margin: 0;
+    color: #FCD34D;
+    font-size: 1.3125rem;
+    font-weight: 800;
+}
+
+.reset-filter {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4375rem;
+    padding: 0.5625rem 0.8125rem;
+    border: 0.0625rem solid #DDEAEA;
+    border-radius: 0.5rem;
+    background: #FFFFFF;
+    color: #63777B;
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.reset-filter:hover {
+    border-color: #2EC4CD;
+    color: #2EC4CD;
+    background: #F1FCFC;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1.4375rem;
+}
+
+.filter-group:last-child {
+    margin-bottom: 0;
+}
+
+.filter-label {
+    color: #405257;
+    font-size: 0.8125rem;
+    font-weight: 700;
+}
+
+.filter-options {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0.5625rem;
+    width: 100%;
+}
+
+.filter-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4375rem;
+    min-height: 2.25rem;
+    padding: 0.5rem 0.9375rem;
+    border: 0.0625rem solid #E4ECEC;
+    border-radius: 0.5rem;
+    background: #FFFFFF;
+    color: #68797D;
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.filter-chip:hover {
+    border-color: #2EC4CD;
+    color: #2EC4CD;
+}
+
+.filter-chip.active {
+    border-color: #2EC4CD;
+    background: #EAFBFB;
+    color: #159FA8;
+}
+
+.grade-dot {
+    width: 0.5625rem;
+    height: 0.5625rem;
+    border-radius: 50%;
+}
+
+.grade-a {
+    background: #37B879;
+}
+
+.grade-b {
+    background: #80C95A;
+}
+
+.grade-c {
+    background: #E8BB43;
+}
+
+.grade-d {
+    background: #EE9145;
+}
+
+.grade-e {
+    background: #E76B6B;
+}
+
+.filter-select-options {
+    justify-content: flex-start;
+}
+
+.filter-select-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 14.375rem;
+    max-width: 100%;
+}
+
+.filter-select-wrap > i {
+    position: absolute;
+    left: 0.8125rem;
+    z-index: 1;
+    color: #2EC4CD;
+    font-size: 0.9375rem;
+    pointer-events: none;
+}
+
+.filter-select-wrap select {
+    width: 100%;
+    height: 2.625rem;
+    padding: 0 2.1875rem 0 2.375rem;
+    border: 0.0625rem solid #E3ECEC;
+    border-radius: 0.5rem;
+    outline: none;
+    appearance: none;
+    background-color: #FFFFFF;
+    color: #52656A;
+    font-size: 0.75rem;
+    cursor: pointer;
+}
+
+.filter-select-wrap::after {
+    content: "\F282";
+    position: absolute;
+    right: 0.8125rem;
+    font-family: "bootstrap-icons";
+    color: #829397;
+    font-size: 0.75rem;
+    pointer-events: none;
+}
+
+.filter-select-wrap select:focus {
+    border-color: #2EC4CD;
+}
+
+.jelajah-products-section {
+    margin-bottom: 2.8125rem;
+}
+
+.products-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 0.9375rem;
+    margin-bottom: 1.4375rem;
+}
+
+.products-heading h2 {
+    color: #FCD34D;
+}
+
+.products-count {
+    padding: 0.5rem 0.8125rem;
+    border-radius: 0.5rem;
+    background: #EFFAFA;
+    color: #6B8588;
+    font-size: 0.75rem;
+}
+
+.products-count strong {
+    color: #159FA8;
+}
+
+.jelajah-product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.375rem;
+}
+
+.jelajah-product-card {
+    min-width: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    background: #FFFFFF;
+    border: 0.0625rem solid #EAF0F0;
+    border-radius: 0.8125rem;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.jelajah-product-card:hover {
+    transform: translateY(-0.25rem);
+    border-color: #2EC4CD;
+    box-shadow: 0 0.625rem 1.75rem rgba(34, 104, 105, 0.10);
+}
+
+.product-image-wrapper {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.product-image-link {
+    display: block;
+    text-decoration: none;
+}
+
+.product-image {
+    width: 100%;
+    height: 11.875rem;
+    overflow: hidden;
+    background: #F1F7F5;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.jelajah-product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+.no-product-image {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #B4C9C6;
+    font-size: 2.5rem;
+}
+
+.product-grade {
+    position: absolute;
+    top: 0.75rem;
+    left: 0.75rem;
+    padding: 0.375rem 0.625rem;
+    border-radius: 0.375rem;
+    background: #FFFFFF;
+    font-size: 0.625rem;
+    font-weight: 800;
+    box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.08);
+}
+
+.product-grade.grade-a {
+    color: #249A61;
+}
+
+.product-grade.grade-b {
+    color: #69A83B;
+}
+
+.product-grade.grade-c {
+    color: #C39422;
+}
+
+.product-grade.grade-d {
+    color: #D77C32;
+}
+
+.product-grade.grade-e {
+    color: #D65353;
+}
+
+.product-card-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 0.9375rem;
+}
+
+.product-category {
+    margin-bottom: 0.4375rem;
+    color: #2EC4CD;
+    font-size: 0.625rem;
+    font-weight: 750;
+}
+
+.product-card-content h3 {
+    margin: 0 0 0.625rem;
+    font-size: 0.9375rem;
+    line-height: 1.4;
+    font-weight: 750;
+}
+
+.product-card-content h3 a {
+    color: #263238;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.product-card-content h3 a:hover {
+    color: #2EC4CD;
+}
+
+.product-merchant,
+.product-location {
+    display: flex;
+    align-items: center;
+    gap: 0.4375rem;
+    margin-bottom: 0.375rem;
+    color: #78888B;
+    font-size: 0.6875rem;
+}
+
+.product-merchant i,
+.product-location i {
+    color: #2EC4CD;
+    font-size: 0.8125rem;
+}
+
+.product-description {
+    min-height: 2.1875rem;
+    margin: 0.5rem 0 0.8125rem;
+    color: #879497;
+    font-size: 0.6875rem;
+    line-height: 1.6;
+}
+
+.product-card-bottom {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 0.4375rem;
+    margin-top: auto;
+    padding-top: 0.75rem;
+    border-top: 0.0625rem solid #F0F3F3;
+}
+
+.product-price {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1875rem;
+}
+
+.product-price strong {
+    color: #1D794A;
+    font-size: 0.9375rem;
+    font-weight: 800;
+}
+
+.product-price span {
+    color: #A0AAAC;
+    font-size: 0.625rem;
+}
+
+.product-stock {
+    color: #829194;
+    font-size: 0.625rem;
+    white-space: nowrap;
+}
+
+.product-card-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5625rem;
+    margin-top: 0.875rem;
+}
+
+.cart-form {
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.cart-icon-button {
+    width: 2.4375rem;
+    height: 2.3125rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 0.5rem;
+    background: #FFBF35;
+    color: #FFFFFF;
+    font-size: 1.125rem;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.cart-icon-button:hover {
+    background: #F2AD1D;
+    transform: translateY(-0.125rem);
+}
+
+.cart-icon-button:disabled {
+    background: #D5DADB;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.buy-now-button {
+    flex: 1;
+    min-width: 0;
+    height: 2.3125rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4375rem;
+    padding: 0 0.5rem;
+    border: none;
+    border-radius: 0.5rem;
+    background: linear-gradient(to bottom right, #2EC4CD, #A3DDA8);
+    color: #FFFFFF;
+    font-size: 0.6875rem;
+    font-weight: 750;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.buy-now-button:hover {
+    background: linear-gradient(to bottom right, #25B4BD, #8CCF96);
+    color: #FFFFFF;
+    transform: translateY(-0.125rem);
+}
+
+.jelajah-no-products,
+.jelajah-empty {
+    grid-column: 1 / -1;
+    width: 100%;
+    padding: 3.4375rem 1.25rem;
+    text-align: center;
+    border-radius: 0.8125rem;
+    background: #F8FCFC;
+    color: #829194;
+}
+
+.jelajah-no-products > i,
+.jelajah-empty > i {
+    color: #2EC4CD;
+    font-size: 2.625rem;
+}
+
+.jelajah-no-products h3,
+.jelajah-empty h3 {
+    margin: 0.9375rem 0 0.4375rem;
+    color: #35484C;
+    font-size: 1.125rem;
+    font-weight: 750;
+}
+
+.jelajah-no-products p,
+.jelajah-empty p {
+    margin: 0;
+    font-size: 0.8125rem;
+}
+
+.jelajah-empty button {
+    margin-top: 1.125rem;
+    padding: 0.625rem 1.0625rem;
+    border: none;
+    border-radius: 0.5rem;
+    background: linear-gradient(to bottom right, #2EC4CD, #A3DDA8);
+    color: #FFFFFF;
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.jelajah-cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5625rem;
+    padding: 2rem;
+    border-radius: 0.9375rem;
+    background: linear-gradient(120deg, #E8FAF8, #F0F9EB);
+}
+
+.jelajah-cta > div > span {
+    display: block;
+    margin-bottom: 0.5625rem;
+    color: #239FA6;
+    font-size: 0.625rem;
+    font-weight: 800;
+    letter-spacing: 0.0875rem;
+}
+
+.jelajah-cta h2 {
+    max-width: 38.75rem;
+    margin: 0 0 0.5625rem;
+    color: #294448;
+    font-size: 1.4375rem;
+    font-weight: 800;
+    line-height: 1.35;
+}
+
+.jelajah-cta p {
+    margin: 0;
+    color: #72888A;
+    font-size: 0.75rem;
+}
+
+.jelajah-cta > a {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.625rem;
+    padding: 0.8125rem 1.125rem;
+    border-radius: 0.5rem;
+    background: linear-gradient(to bottom right, #2EC4CD, #A3DDA8);
+    color: #FFFFFF;
+    font-size: 0.75rem;
+    font-weight: 750;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.jelajah-cta > a:hover {
+    background: linear-gradient(to bottom right, #25B4BD, #8CCF96);
+    color: #FFFFFF;
+    transform: translateY(-0.125rem);
+}
+
+@media (max-width: 68.75rem) {
+    .jelajah-heading-image {
+        width: 18rem;
+        margin-right: 0;
+    }
+
+    .jelajah-heading-image img {
+        width: 105%;
+        max-width: 20rem;
+    }
+
+    .jelajah-product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.0625rem;
+    }
+
+    .product-image {
+        height: 10.9375rem;
+    }
+}
+
+@media (max-width: 48rem) {
+    .jelajah-page {
+        padding: 0.75rem 0.75rem 2.8125rem;
+    }
+
+    .jelajah-heading {
+        min-height: auto;
+        padding: 1.2rem 0 0.4rem;
+        margin-bottom: 0.3125rem;
+    }
+
+    .jelajah-heading-content {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    .jelajah-heading-text {
+        width: 100%;
+    }
+
+    .jelajah-heading-image {
+        width: 15rem;
+        flex: none;
+        align-self: center;
+        margin: 0.5rem auto 0;
+    }
+
+    .jelajah-heading-image img {
+        width: 100%;
+        max-width: 16rem;
+    }
+
+    .jelajah-heading-content h1 {
+        font-size: clamp(2.3rem, 8vw, 3rem);
+        margin-bottom: 0.6rem;
+    }
+
+    .jelajah-heading-content p {
+        font-size: 1rem;
+        line-height: 1.6;
+        margin-bottom: 0.7rem;
+    }
+
+    .section-eyebrow {
+        flex-wrap: wrap;
+        font-size: 0.72rem;
+        gap: 0.5rem;
+        margin-bottom: 0.6rem;
+    }
+
+    .welcome-logo {
+        width: 2rem;
+        height: 2rem;
+    }
+
+    .jelajah-search-section {
+        margin-bottom: 1.25rem;
+    }
+
+    .jelajah-filter-section {
+        padding: 1.125rem;
+    }
+
+    .jelajah-section-heading {
+        align-items: flex-start;
+    }
+
+    .jelajah-section-heading h2,
+    .products-heading h2 {
+        font-size: 1.125rem;
+    }
+
+    .filter-chip {
+        font-size: 0.6875rem;
+        padding: 0.5rem 0.6875rem;
+    }
+
+    .jelajah-product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.8125rem;
+    }
+
+    .product-image {
+        height: 9.6875rem;
+    }
+
+    .product-card-content {
+        padding: 0.6875rem;
+    }
+
+    .product-card-content h3 {
+        font-size: 0.8125rem;
+    }
+
+    .product-price strong {
+        font-size: 0.8125rem;
+    }
+
+    .products-heading {
+        align-items: flex-start;
+    }
+
+    .products-count {
+        font-size: 0.625rem;
+    }
+
+    .jelajah-cta {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 1.5rem;
+    }
+
+    .jelajah-cta h2 {
+        font-size: 1.25rem;
+    }
+}
+
+@media (max-width: 30rem) {
+    .jelajah-heading-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .jelajah-heading-content p {
+        font-size: 0.9rem;
+    }
+
+    .jelajah-heading-image {
+        width: 13rem;
+    }
+
+    .jelajah-heading-image img {
+        width: 100%;
+        max-width: 14rem;
+    }
+
+    .jelajah-product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.625rem;
+    }
+
+    .product-image {
+        height: 7.8125rem;
+    }
+
+    .product-card-content {
+        padding: 0.5625rem;
+    }
+
+    .product-card-content h3 {
+        font-size: 0.75rem;
+    }
+
+    .product-description {
+        font-size: 0.625rem;
+    }
+
+    .product-stock {
+        font-size: 0.5625rem;
+    }
+
+    .cart-icon-button {
+        width: 2.125rem;
+        height: 2.1875rem;
+    }
+
+    .buy-now-button {
+        height: 2.1875rem;
+        font-size: 0.625rem;
+        gap: 0.25rem;
+    }
+
+    .product-card-actions {
+        gap: 0.375rem;
+    }
+
+    .reset-filter {
+        padding: 0.5rem;
+        font-size: 0.625rem;
+    }
+
+    .filter-select-wrap {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .jelajah-page *,
+    .jelajah-page *::before,
+    .jelajah-page *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}

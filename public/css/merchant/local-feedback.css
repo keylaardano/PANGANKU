@@ -1,0 +1,162 @@
+[data-merchant-flash][hidden] {
+    display: none!important;
+}
+.merchant-local-feedback {
+    position: static!important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: .35rem;
+    align-self: center;
+    flex: 0 1 auto;
+    max-width: 100%;
+    margin: .25rem .5rem;
+    color: #13734e!important;
+    font: 600 .75rem/1.4 Inter,sans-serif!important;
+    overflow-wrap: anywhere;
+    background: none;
+    border: 0;
+    box-shadow: none;
+    padding: 0;
+}
+.merchant-local-feedback.is-error {
+    color: #a43b3b!important;
+}
+.merchant-local-feedback>span {
+    flex: none;
+    font-size: .9rem;
+    line-height: 1;
+}
+body.simple-products .sp-shell .sp-action-feedback {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    margin: .45rem 0 0;
+    padding: 0;
+    grid-column: 1/-1;
+    grid-row: auto;
+}
+body.simple-products .sp-shell .sp-actions {
+    align-items: stretch;
+}
+body.simple-products .sp-shell .sp-actions .sp-manage,body.simple-products .sp-shell .sp-actions .sp-delete-form {
+    min-height: 2.75rem;
+}
+body.simple-products .sp-shell .sp-actions .sp-delete-form {
+    display: flex;
+    margin: 0;
+}
+body.simple-products .sp-shell .sp-actions .sp-delete {
+    height: auto;
+    min-height: 2.75rem;
+    flex: 1;
+}
+.merchant-spinner {
+    display: inline-block;
+    flex: none;
+    width: 13px;
+    height: 13px;
+    border: 1.5px solid currentColor;
+    border-right-color: transparent;
+    border-radius: 50%;
+    animation: merchant-spin .7s linear infinite;
+}
+@keyframes merchant-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+button[aria-busy="true"] {
+    opacity: .72!important;
+    cursor: wait!important;
+    white-space: nowrap;
+    overflow: hidden;
+}
+.merchant-local-feedback,.local-feedback:not([hidden]),.profile-feedback-success:not([hidden]),.profile-feedback-error:not([hidden]) {
+    font-size: 12px!important;
+    line-height: 1.4;
+    box-shadow: none!important;
+    background: transparent!important;
+    border: 0!important;
+    overflow-wrap: anywhere;
+}
+.merchant-local-feedback>span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    width: 12px;
+    height: 12px;
+    font-size: 9px;
+}
+.merchant-local-feedback {
+    margin: 0 .5rem;
+    vertical-align: middle;
+}
+@media(max-width:600px) {
+    .merchant-local-feedback {
+        flex-basis: 100%;
+        margin: .35rem 0 0;
+        white-space: normal;
+    }
+    .pickup-actions,.inline-actions {
+        flex-wrap: wrap;
+    }
+}
+@media(prefers-reduced-motion:reduce) {
+    .merchant-spinner {
+        animation: none;
+    }
+}
+html body .merchant-local-feedback:not([hidden]) {
+    display: flex!important;
+    position: static!important;
+    flex: 0 0 100%!important;
+    grid-column: 1/-1!important;
+    width: 100%!important;
+    max-width: 100%!important;
+    min-width: 0!important;
+    align-items: flex-start!important;
+    justify-content: flex-end!important;
+    text-align: right!important;
+    margin: 6px 0 0!important;
+    white-space: normal!important;
+    overflow-wrap: anywhere!important;
+    box-sizing: border-box!important;
+}
+html body .merchant-feedback-row-host {
+    flex-wrap: wrap!important;
+}
+html body .merchant-local-feedback[hidden],html body .local-feedback[hidden] {
+    display: none!important;
+}
+html body.profile-redesign #appView :is(.form-foot,.pickup-actions,.inline-actions,.cover-actions) {
+    flex-wrap: wrap!important;
+    justify-content: flex-end!important;
+}
+html body.profile-redesign #appView :is(.form-foot,.pickup-actions,.inline-actions,.cover-actions) > :is(.local-feedback,.profile-feedback) {
+    order: 99!important;
+    flex: 0 0 100%!important;
+    width: 100%!important;
+    max-width: 100%!important;
+    min-width: 0!important;
+    text-align: right!important;
+    margin: 4px 0 0!important;
+}
+html body.profile-redesign #appView .profile-feedback:not(:has(.profile-feedback-error:not([hidden]),.profile-feedback-success:not([hidden]))) {
+    display: none!important;
+}
+html body.edit-product-page #pkForm .edit-save-actions {
+    flex-wrap: wrap!important;
+}
+html body #pkMessage,html body #scanNotice,html body #cameraNotice {
+    font: 500 12px/1.45 Inter,sans-serif!important;
+    color: #a43b3b!important;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+html body :is(#pkMessage,#scanNotice,#cameraNotice):empty {
+    display: none!important;
+}
