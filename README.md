@@ -1,58 +1,128 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# PANGANKU
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+**Marketplace Pangan Surplus Berbasis AI untuk Mengurangi Food Waste**
 
-## About Laravel
+## Deskripsi Proyek
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+PANGANKU merupakan platform marketplace berbasis website yang menghubungkan penjual dan pembeli untuk mengurangi limbah pangan (food waste). Platform ini memfasilitasi penjualan kembali pangan berlebih yang masih layak dikonsumsi, seperti kelebihan stok, hasil panen berlebih, dan produk yang mendekati tanggal kedaluwarsa dengan harga yang lebih terjangkau.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+PANGANKU memiliki dua jenis pengguna, yaitu pembeli dan penjual, dengan fitur yang disesuaikan berdasarkan perannya. Website ini dilengkapi AI Food Scanner berbasis Google Gemini AI untuk menganalisis kondisi visual pangan, memprediksi grade, serta memberikan rekomendasi penyimpanan. Melalui PANGANKU, pangan berlebih dapat dimanfaatkan kembali, memberikan nilai ekonomi, dan mendukung konsumsi pangan berkelanjutan.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## Fitur Utama
 
-## Learning Laravel
+### Pembeli
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+- Login dan registrasi.
+- Pencarian, filter, dan detail produk.
+- Keranjang, checkout, dan pembayaran.
+- Kontribusi, riwayat pesanan, dan ulasan.
+- Pengelolaan profil.
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### Penjual
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+- Login dan registrasi.
+- Dashboard penjualan.
+- Manajemen produk dan pesanan.
+- AI Food Scanner dan hasil analisis.
+- Manajemen keuangan dan profil toko.
 
-## Agentic Development
+## Teknologi
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+Laravel, HTML, CSS, Bootstrap, JavaScript, MySQL, Google Gemini AI API, Xendit, dan OpenStreetMap.
 
-```bash
-composer require laravel/boost --dev
+## Cara Menjalankan Website
 
-php artisan boost:install
-```
+Pastikan PHP, Composer, Node.js, npm, dan MySQL sudah tersedia.
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+1. Clone repository GitHub dan masuk ke folder proyek.
+2. Jalankan `composer install` dan `npm install`.
+3. Salin `.env.example` menjadi `.env`, lalu jalankan `php artisan key:generate`.
+4. Aktifkan MySQL, buat database `panganku`, dan sesuaikan konfigurasi database serta API pada `.env`.
+5. Import file database SQL jika tersedia, atau jalankan `php artisan migrate` dan `php artisan db:seed`.
+6. Jalankan `php artisan storage:link`.
+7. Jalankan `php artisan serve` dan `npm run dev` pada terminal terpisah.
+8. Akses http://localhost:8000.
 
-## Contributing
+## Tangkapan Layar Website
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### Halaman Umum
 
-## Code of Conduct
+#### Landing Page
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+![Landing Page](screenshots/landing.png)
 
-## Security Vulnerabilities
+#### Login Pembeli
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+![Login Pembeli](screenshots/login-pembeli.png)
 
-## License
+#### Register Pembeli
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+![Register Pembeli](screenshots/register-pembeli.png)
+
+#### Login Penjual
+
+![Login Penjual](screenshots/login-penjual.png)
+
+#### Register Penjual
+
+![Register Penjual](screenshots/register-penjual.png)
+
+### Pembeli
+
+#### Beranda
+
+![Beranda](screenshots/beranda.png)
+
+#### Jelajah Marketplace
+
+![Jelajah Marketplace](screenshots/jelajah.png)
+
+#### Detail Produk
+
+![Detail Produk](screenshots/detail-produk.png)
+
+#### Keranjang
+
+![Keranjang](screenshots/keranjang.png)
+
+#### Konfirmasi Pesanan
+
+![Konfirmasi Pesanan](screenshots/konfirmasi-pesanan.png)
+
+#### Pembayaran Xendit
+
+![Pembayaran Xendit](screenshots/pembayaran.png)
+
+#### Kontribusi
+
+![Kontribusi](screenshots/kontribusi.png)
+
+### Penjual
+
+#### Dashboard
+
+![Dashboard](screenshots/dashboard-penjual.png)
+
+#### Pesanan
+
+#### Produk
+
+![Produk](screenshots/produk-penjual.png)
+
+#### AI Food Scanner
+
+![AI Food Scanner](screenshots/scan-ai.png)
+
+#### Hasil Analisis AI
+
+#### Keuangan
+
+![Keuangan](screenshots/keuangan.png)
+
+#### Profil Toko
+
+![Profil Toko](screenshots/profil-toko.png)
+
+---
+
+**PANGANKU — Pangan Berlebih Bukan Berarti Harus Terbuang!**
